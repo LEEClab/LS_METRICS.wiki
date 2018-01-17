@@ -1,5 +1,5 @@
 ## [Home](Home)
-## [Brief description](LSCorridorsDescription)
+## [Brief description](LSMetricsDescription)
 ## Using LSCorridors
 1. Installation and Launching
     1. [Installing GRASS GIS](Installation)
