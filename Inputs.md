@@ -1,1 +1,1 @@
-Here we briefly explain how to set some important parameters used in LSmetrics. Again, make sure your input raster is using a metric geographic coordinates system.
+Here we briefly explain how to set some important parameters used in LSmetrics. Again, make sure your input raster is using a metric coordinate reference system (CRS).
