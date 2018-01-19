@@ -10,6 +10,6 @@
 3. [LSMetrics outputs](Outputs)
 4. [PDF manual](https://github.com/LEEClab/LS_CORRIDORS/blob/master/Tutorial_LSCorridors_v1_0_0_2016_06_d01.pdf)
 
-## [About the LSMetrics team](LSCMetrics Team)
+## [About the LSMetrics team](LSMetrics Team)
 ## [Contact us](ContactUs)
 ## [Visit LEEC lab website](http://leec.eco.br)
