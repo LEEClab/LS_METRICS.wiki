@@ -4,6 +4,7 @@
 1. Installation and Launching
     1. [Downloading LSMetrics](Download)
     2. [Installing GRASS GIS](Installation)
+    3. [Installing GRASS GIS2](Installation2)
     3. [Open or load a GRASS project and import your maps into GRASS](GRASS Project)
     4. [Run LSMetrics](Run LSMetrics)
 2. [Preparation of inputs](Inputs)
