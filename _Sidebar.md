@@ -12,7 +12,7 @@
 5. [LSMetrics outputs](Outputs)
     1. [Structural connectivity](Structural)
     2. [Functional connectivity](Functional)
-    3. [Habitat, Core and Edge amounts](Amount)
+    3. [Edge, Habitat, and Core area](Amount)
     4. [Diversity](Diversity)
 
 6. [PDF manual](https://github.com/LEEClab/LS_CORRIDORS/blob/master/Tutorial_LSCorridors_v1_0_0_2016_06_d01.pdf)
