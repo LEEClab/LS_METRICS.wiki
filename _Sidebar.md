@@ -7,7 +7,9 @@
 4. [Preparation of inputs](Inputs)
     1. [Binary maps](Binary)
     2. [Edge depth](Edge)
-    3. [Distances](Distance)
+    3. [How to choose the window size?](Window size)
+    4. [Distances](Distance)
+
 5. [LSMetrics outputs](Outputs)
     1. [Structural connectivity](Structural)
     2. [Functional connectivity](Functional)
