@@ -35,13 +35,12 @@ Take a look at the Ubuntu GUI
 
 Now take a look at the Windows GUI
 
-<img src="images/LSMetrics_logo_low_res.png"/>
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/LSMetrics_logo_low_res.png)
 
 LSMetrics is currently based on binary (habitat/non-habitat) maps. If your maps are already classified this way, 
 you can use them straightforwardly as input to calculate metrics and statistics. If not, first you should select `Create binary map` 
 and tell the app which codes correspond to habitat. Then, you can use the resulting map as input to calculate landscape metrics.
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/LSMetrics_GUI.png)
 
 
 
