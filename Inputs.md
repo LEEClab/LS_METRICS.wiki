@@ -1,2 +1,1 @@
-Here we briefly explain how to set some important parameters used in LSmetrics.
-In LSmetrics, all the metrics use a binary raster as input. If the user has a more diverse land use map, with several habitat codes, it is possible to generate a binary map from it based on a list of pixel codes corresponding to habitat. 
+Here we briefly explain how to set some important parameters used in LSmetrics. Again, make sure your input raster is using a metric geographic coordinates system.
