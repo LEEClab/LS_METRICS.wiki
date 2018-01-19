@@ -1,6 +1,6 @@
 ### Single
 
-LSMetrics is currently based on binary (habitat/non-habitat) raster(s) as input(s). Yes, you can automatically set calculations for several rasters as once. If your maps are already classified this way, you can use them straightforwardly as input to calculate metrics and statistics. If not, first you should select `Create binary map` and tell the app which pixel unique codes correspond to habitat. Then, you can use the resulting map as input to calculate landscape metrics.
+LSMetrics is currently based on binary (habitat/non-habitat) raster(s) as input(s). Gladly, you can automatically set calculations for several rasters as once. If your map(s) are already classified this way (binary), you can use them straightforwardly as input to calculate metrics. If not, first you should select `Create binary map` and tell the app which pixel unique codes correspond to habitat. Then, you can use the resulting map as input to calculate landscape metrics.
 
 ### Multiple
 
