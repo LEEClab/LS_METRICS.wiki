@@ -1,5 +1,5 @@
-	Shannon
-	Simpson
-	Pielou
-	Renyi
-	Alpha
+### Shannon
+### Simpson
+### Pielou
+### Renyi
+### Alpha
