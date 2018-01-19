@@ -11,9 +11,10 @@
     4. [Distance from edge](Distance)
 5. [LSMetrics outputs](Outputs)
     1. [Structural connectivity](Structural)
-    2. [Functionl connectivity](Functional)
-    3. [Diversity](Diversity)
-    4. [Habitat, Core and Edge amounts](Amount)
+    2. [Functional connectivity](Functional)
+    3. [Habitat, Core and Edge amounts](Amount)
+    4. [Diversity](Diversity)
+
 6. [PDF manual](https://github.com/LEEClab/LS_CORRIDORS/blob/master/Tutorial_LSCorridors_v1_0_0_2016_06_d01.pdf)
 
 ## [Contact us](ContactUs)
