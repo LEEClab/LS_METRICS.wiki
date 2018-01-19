@@ -1,7 +1,7 @@
 ## [Home](Home)
 ## [Brief description](LSMetricsDescription)
 ## Using LSMetrics
-1. Installation and Launching
+1. [Installation and Launching](Installation)
     1. [Downloading LSMetrics](Download)
     2. [Installing GRASS GIS](Installation)
     3. [Starting](Starting)
