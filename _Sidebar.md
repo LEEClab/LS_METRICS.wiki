@@ -17,4 +17,4 @@
 6. [PDF manual](https://github.com/LEEClab/LS_CORRIDORS/blob/master/Tutorial_LSCorridors_v1_0_0_2016_06_d01.pdf)
 
 ## [Contact us](ContactUs)
-## [About LEEC lab](LEEC)
+## [About LEEC lab and LS apps](LEEC)
