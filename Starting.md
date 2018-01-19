@@ -37,4 +37,7 @@ Now take a look at the Windows GUI
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/LSMetrics_GUI_win_low_res.png)
 
 
+#### Notes on screen resolution
+
+If the GUI does not appear completely in your screen, check your screen resolution (at least 900) and your percent of text display (up to 125%) so that the program window entirely appears.
 
