@@ -35,7 +35,7 @@ Take a look at the Ubuntu GUI
 
 Now take a look at the Windows GUI
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/LSMetrics_logo_low_res.png)
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/LSMetrics_GUI_win_low_res.png)
 
 LSMetrics is currently based on binary (habitat/non-habitat) maps. If your maps are already classified this way, 
 you can use them straightforwardly as input to calculate metrics and statistics. If not, first you should select `Create binary map` 
