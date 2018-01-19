@@ -9,14 +9,15 @@ distances are measured in meters, so that areas and distances are calculated in 
 
 Now, it is time to use the app itself. Use the GRASS terminal (the black screen) to start LSMetrics. First change to LSMetrics directory and run it using python:
 ```bash
-# Change to code directory
+# Change to the code directory where you saved the program
 cd "LS_METRICS/_LSMetrics_v1_0_0"
 
-# Run LSMetrics
+# Run LSMetrics 
 python LSMetrics_v1_0_0.py
 ```
 
-Note: on MS Windows, you may have to change to the partition where the code is located before changing to its directory. E.g.:
+### Note! 
+On MS Windows, you may have to change to the partition where the code is located before changing to its directory. E.g.:
 
 ```bash
 D:
