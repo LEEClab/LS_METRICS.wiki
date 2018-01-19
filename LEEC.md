@@ -1,3 +1,5 @@
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/LSapps_bg.png)
+
 The LEEC lab team has developed several tools for spatial and landscape analysis:
 #### [LSMetrics](https://github.com/LEEClab/LS_METRICS)
 #### [LSCorridors](https://github.com/LEEClab/LS_CORRIDORS)
