@@ -2,12 +2,11 @@
 
 LSMetrics runs within GRASS GIS and uses many of its modules and functionalities, so you first need to have GRASS installed in your computer. We recommend you install GRASS version 7.2.2. Follow the instructions.
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/install_grass_gis.png)
-
-
 # Installing GRASS GIS
 
 LSMetrics was developed and runs inside GRASS GIS environment, version 7.2.x. Thus, we strongly recommend the use of one of these GRASS versions. It is possible to download this software at the [GRASS GIS website](https://grass.osgeo.org/).
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/install_grass_gis.png)
 
 ## MS Windows
 
