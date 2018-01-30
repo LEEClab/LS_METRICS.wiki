@@ -10,3 +10,5 @@ Considering a specified Edge depth, this metric classifies the pixels as belongi
 
 Percentage of habitat and edge within a search radius (Window size parameter), given a specified edge depth (Edge depths parameter).
 
+### Calculate area of edge/core clumps?
+
