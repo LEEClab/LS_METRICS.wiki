@@ -5,11 +5,11 @@ After choosing the codes for habitat, the user must choose the window size that 
 
 Given an extent value (or a list of values), the diversity around each pixel is calculated by computing the proportion pi of each land use inside a window of such an extent and calculating the Shannon index from it (Magurran 2004). Therefore, the landscape diversity around a pixel depends on the number of different land use classes around it and on the amount of each class.
 
-### Simpson´s diversity (1949) 
+### Simpson´s diversity (Simpson 1949) 
 
 Diversity is based on the probability that two interacting individuals of a population belong to the same species. In our case, 2 patches belonging to the same land use class
 
-### Pielou´s evenness (1966)
+### Pielou´s evenness (Pielou 1966)
 
 This index compares the measured diversity to the corresponding maximum value in landscape.
 
