@@ -10,7 +10,7 @@ If you choose all metrics, you will see them in the output file you´ve chosen b
 
 Take a look on the output file names for our example data:
 
-####_HABMAT_0060m_fid
+#### _HABMAT_0060m_fid
 _HABMAT_0060m_fragment_AreaHA
 _HABMAT_0100m_func_connect_AreaHA
 _HABMAT_0060m_structural_connectivity
