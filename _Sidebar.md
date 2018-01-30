@@ -6,9 +6,10 @@
 3. [Starting](Starting)
 4. [Preparation of inputs](Inputs)
     1. [Codes for habitat and Binary maps](Binary)
-    2. [Edge depth](Edge)
-    2. [Window size](Window)
-    4. [Distances](Distance)
+    2. [Single or Multiple maps?](Multiple)
+    3. [Edge depth](Edge)
+    4. [Window size](Window)
+    5. [Distances](Distance)
 
 5. [LSMetrics outputs](Outputs)
     1. [Structural connectivity](Structural)
