@@ -5,7 +5,7 @@
 2. [Installing GRASS GIS](Installation)
 3. [Starting](Starting)
 4. [Preparation of inputs](Inputs)
-    1. [Binary maps](Binary)
+    1. [Codes for habitat and Binary maps](Binary)
     2. [Edge depth](Edge)
     2. [Window size](Window)
     4. [Distances](Distance)
