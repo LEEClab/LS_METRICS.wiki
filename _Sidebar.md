@@ -2,7 +2,7 @@
 ## [Brief description](LSMetricsDescription)
 ## Using LSMetrics
 1. [Downloading LSMetrics](Download)
-2. [Installing GRASS GIS](Installation)
+2. [Installing GRASS GIS](InstallGRASS)
 3. [Starting](Starting)
 4. [Preparation of inputs](Inputs)
     1. [Codes for habitat and Binary maps](Binary)
