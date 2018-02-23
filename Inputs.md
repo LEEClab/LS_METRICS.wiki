@@ -9,7 +9,7 @@ aqui eu tb sugiro vc escrever um pequeno texto dando exemplo de como classificar
 pode ser?
 Sim, veja:
 
-LSMetrics input maps can be binary maps or non-binary land use maps. Binary maps contain "1" and "0" values. Non-binary maps can include different land use classes, such as different types of forests and matrices (pasture, highways). Each class is then assigned a code, an integer, which represents its meaning. Forests, for example, can be "6", pastures are "12" and water equals "1". It is the responsibility of the user to define the codes of each class, so that they can select the codes of their interest in LSMetrics.
+LSMetrics input maps can be binary maps or non-binary land use maps. Binary maps contain "1" and "0" values. Non-binary maps can include different land use classes, such as different types of forests and matrices (pasture, highways). Each class is then assigned a code, an integer, which represents its meaning. Forests, for example, can be "6", pastures are "12" and water equals "8", as roads equals "3". It is the responsibility of the user to define the codes of each class, so that they can select the codes of their interest in LSMetrics.
 
 See in the figure below a binary and land use raster representation with several classes, using as example a location in Rio de Janeiro, near the Reserva Biológica Poço das Antas.
 
