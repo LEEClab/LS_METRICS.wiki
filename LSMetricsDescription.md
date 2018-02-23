@@ -61,5 +61,5 @@ Niebuhr, B. B. S.; Martello, F.; Ribeiro, J. W.; Vancine, M. H.; Muylaert, R. L.
 * [`previous_versions`](https://github.com/LEEClab/LS_METRICS/tree/master/previous_versions): Old versions of the code.
 * [`grassdb_test`](https://github.com/LEEClab/LS_METRICS/tree/master/grassdb_test): raster maps for testing. This includes:
    1. `APA_Sao_Joao_RJ_cut_SIRGAS_UTM23S.tif`: A resistance map in Rio de Janeiro state, Brazil, inside the [Golden Lion Tamarin](http://www.iucnredlist.org/details/11506/0) (GLT) occurrence region. The map was classified based on [LANDSAT 7](http://landsat.usgs.gov/) satellite images.
-   2. `SP_RioClaro_use_raster.tif` and `ST_list1.txt`: A raster of the municipality of Rio Claro, State of São Paulo, Brazil.
+   2. `SP_RioClaro_use_raster.tif` : A land use raster of the municipality of Rio Claro, State of São Paulo, Brazil.
 
