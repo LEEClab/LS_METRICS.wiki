@@ -4,7 +4,7 @@ The output value of each pixel will represent the distance of this pixel to the 
 
 ### Classify edge/core/matrix
 
-"_HABMAT"
+**_HABMAT**
 
 Considering a specified Edge depth, this metric classifies the pixels as belonging to three categories: edge, core and matrix. How species really use habitat area would be represented by the core area, since many species have limitations on using edges or less quality areas than their preferred habitat.
 
