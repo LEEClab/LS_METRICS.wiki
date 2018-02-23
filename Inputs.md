@@ -25,3 +25,8 @@ Satellite images can be classified by image interpretation or automatic classifi
 
 [Tutorial 1: Your First Land Cover Classification](https://www.youtube.com/watch?v=GFrDgQ6Nzqs&t=486s)
 
+There are many alternatives of land use maps and binary maps for different geographic regions. Take a look:
+
+[MapBiomas](http://mapbiomas.org)
+
+[GlobalForestWatch](http://www.globalforestwatch.org)
