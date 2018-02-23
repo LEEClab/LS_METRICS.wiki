@@ -15,6 +15,8 @@ See in the figure below a binary and land use raster representation with several
 
 The example map of LS metrics also contains land use classes in the municipality of Rio Claro.
 
-Satellite images can be classified by image interpretation or automatic classification algorithms (supervised or unsupervised). If you need to map your study area, consider the following auxiliary readings:
-`http://www.igismap.com/image-classification-in-qgis-supervised-and-unsupervised-classification/`
+Satellite images can be classified by image interpretation or automatic classification algorithms (supervised or unsupervised). If you need to map your study area, consider the following auxiliary readings and vide:
+
+[Supervised and unsupervisedclassification]`http://www.igismap.com/image-classification-in-qgis-supervised-and-unsupervised-classification/`
+[Tutorial 1: Your First Land Cover Classification](https://www.youtube.com/watch?v=GFrDgQ6Nzqs&t=486s)
 
