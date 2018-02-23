@@ -24,6 +24,39 @@ To make your life easier, we make available a GRASS db test file with two raster
 
 ** acho que aqui vale a pena colocar os dois mapas (plots) e descrever de onde eles vieram... começa que eu completo **
 
+Note that you can display the maps either by coding or by clicking. If you choose clicking, then follow the steps to visualize out both example data:
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/add_raster_map_layer.png)
+
+Choose the São João raster map:
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/ok_sao_joao.png)
+
+Choose the Rio Claro raster map:
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/ok_rio_claro.png)
+
+Now see below how the example maps will appear in GRASS display
+
+São João, State of Rio de Janeiro
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/display_sao_joao.png)
+
+
+Rio Claro map, State of São Paulo
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/display_rio_claro.png)
+
+Now see the code for loading the already existent example data:
+
+´d.rast map=APA_Sao_Joao_RJ_cut_SIRGAS_UTM23S@PERMANENT´
+
+´d.rast map=SP_RioClaro_use_raster@PERMANENT´
+
+
+
+
+
 ## Run LSMetrics
 
 Now, it is time to use the package itself. Use the GRASS terminal (the black screen) to start LSMetrics. First change to LSMetrics directory and run it using python:
