@@ -54,7 +54,9 @@ Now see the code for loading the already existent example data:
 ´d.rast map=SP_RioClaro_use_raster@PERMANENT´
 
 
+## Importing other rasters (your own SIG data)
 
+To work with your own GIS data, you must create a location with an EPSG that is similar to your data´s. For example, if your rasters are in UTM 23 South projection with a SIRGAS 2000 datum, your GRASS location should be exactly on this projection. Follow the next steps to create a projection and import a raster map, so you can run LSMetrics with your own data.
 
 
 ## Run LSMetrics
