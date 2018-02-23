@@ -3,6 +3,7 @@
 ### Patch size
 
 **_patch_AreaHA**
+
 Summed area of one or more fragments connected by structural corridors (including the area of the corridors connecting them); if there are no fragments connected to the fragment in question, the value of this metric is equal to “fragment size”;
 
 ### Fragment size
@@ -20,6 +21,7 @@ Difference (given in ha) between the Patch size and the Fragment size metrics; w
 ### Proportion of habitat
 
 **_habitat_pct_1000m**
+
 Proportion of the target landscape classes.
 
 #### How to choose the window size?
