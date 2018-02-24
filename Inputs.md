@@ -15,12 +15,13 @@ LSMetrics input maps can be binary maps or non-binary land use maps. Binary maps
 
 See in the figure below a land use raster representation with several classes, using as example a location in Rio de Janeiro, near the Reserva Biológica Poço das Antas.
 
-![sao_joao_layout](https://github.com/LEEClab/LS_METRICS/blob/master/images/sao_joao_layout.png)
+<!---![sao_joao_layout](https://github.com/LEEClab/LS_METRICS/blob/master/images/sao_joao_layout.png) -->
+
+[[/images/sao_joao_layout.png|sao_joao_layout]]
 
 Now note that the codes are showed as integers. See the main codes meaning below:
 
-![sao_joao_classes](https://github.com/LEEClab/LS_METRICS/blob/master/images/sao_joao_classes.png)
-
+[[/images/sao_joao_classes.png|sao_joao_classes]]
 The example map of LS metrics also contains land use classes in the municipality of Rio Claro.
 
 Satellite images can be classified by image interpretation or automatic classification algorithms (supervised or unsupervised). If you need to map your study area, consider the following auxiliary readings and video:
