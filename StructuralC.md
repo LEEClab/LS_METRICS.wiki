@@ -4,7 +4,7 @@
 
 Summed area of one or more fragments connected by structural corridors (including the area of the corridors connecting them); if there are no fragments connected to the fragment in question, the value of this metric is equal to “fragment size”;
 
-![](LS_METRICS/images/patch_size.png)
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/patch_size.png)
 
 ### Fragment size
 Area (given in ha) of any structurally isolated fragment, of any size, or the area of a fragment connected to another fragment by a structural corridor. Structural corridors are identified as parts of fragments with a width smaller than two times the specified edge depth;
