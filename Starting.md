@@ -60,9 +60,26 @@ Now you can star your GRASS session 👍
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/enter_grass.png)
 
 
+
 ## Importing data in a grass session
 
+Now that you opened a grass session, see how GRASS-GIS looks like:
 
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/grass_looks_like.png)
+
+Let´s import your raster data using the function r.in.gdal, but clicking:
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/import_raster_data.png)
+
+Where is your raster data? Browse to import:
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/browse_to_import.png)
+
+And finally, click on "Import"
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/import.png)
+
+Follow the next session to visualize your imported map(s) in GRASS display with our example data.
 
 ## GRASS database for testing
 
