@@ -2,23 +2,10 @@
 
 ## Open or load a GRASS project
 
-Open GRASS GIS and load or create your project location. If you do not know how to configure a project in GRASS, take a look [here](https://grass.osgeo.org/grass72/manuals/helptext.html). 
+Open GRASS GIS and load or create your project location. If you do not know how to configure a project in GRASS, take a look [here](https://grass.osgeo.org/grass72/manuals/helptext.html). Here we show one way of creating a GRASS location.
 
-**Observation: Make sure that your imported maps are in a projected coordinate reference system (CRS), in which distances are measured in meters, so that areas and distances are calculated in a meaningful way.**
-
-** Mudei aqui**
-
-** SERA QUE VALE A PENA FAZER UNS PRINTS E MOSTRAR COMO CONFIGURAR UM PROJETO GRASS? eu acho que sim... Re: ASSIM? Será que compensa organizar essa seção em links diferentes? **
-
-## Import your maps into GRASS (your own SIG data)
-
-After that, you should import your raster maps into GRASS environment. Have a look at [this](https://grass.osgeo.org/grass70/manuals/r.in.gdal.html) and [this](https://grasswiki.osgeo.org/wiki/Importing_data).
-
-<** SERA QUE VALE A PENA FAZER UNS PRINTS E MOSTRAR COMO importar? eu acho que sim... **
-daria para mostrar pela linha de comando (sem print, só usando comando aqui mesmo) e tb uns prints de como fazer isso pela interface do grass, só apertando botoes
-(colocar todos os prints em slides de ppt!)>
-
-To work with your own GIS data, you must create a location with an EPSG that is similar to your data´s. For example, if your rasters are in UTM 23 South projection with a SIRGAS 2000 datum, your GRASS location should be exactly on this projection. Follow the next steps to create a projection and import a raster map, so you can run LSMetrics with your own data.
+A GRASS location is a project that keeps all maps and spatial data cohesive under the same Datum and Projection. 
+To work with your own GIS data, you must create a location with an EPSG (a code that represent a combination of datum and projection) that is similar to your data's. For example, if your rasters are in UTM 23 South projection with a SIRGAS 2000 datum, your GRASS location should be exactly on this projection. Follow the next steps to create a projection and import a raster map, so you can run LSMetrics with your own data.
 
 Click on New Location wizard as follows:
 
@@ -33,18 +20,18 @@ Browse the file containing the rasters of interest:
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/where_is_your_gis_data.png) -->
 [[/images/where_is_your_gis_data.png]]) 
 
-Choose a simple name for your Location (Here we keep as the default newLocation). 
-**Don´t use spaces on the name, nor special characters!!!!!!!!!**
+Choose a simple name for your Location (Here we keep as the default newLocation):    
+**(Please avoid using spaces and special characters on the name of the location!!!)**
 
 [[/images/name_location.png]]) 
 
-Now it´s time to select your working EPSG, which is basically the [spatial reference system](https://en.wikipedia.org/wiki/Spatial_reference_system) you data have. If you don´t know which one is it, figure it out [here](http://spatialreference.org/ref/epsg/).
+Now it is time to select your working EPSG, which is basically the [spatial reference system](https://en.wikipedia.org/wiki/Spatial_reference_system) of your data. If you don't know which one is it, figure it out [here](http://spatialreference.org/ref/epsg/).
 
 [[/images/select_EPSG.png]]) 
 
 [[/images/define_EPSG.png]]) 
 
-You also can easily read the right spatial references system from a georeference file.
+You also can easily read the right spatial references system from a georeferenced file.
 
 [[/images/read_projection.png|read_projection]]
 
@@ -56,17 +43,23 @@ Just find the file in you computer and GRASS will get the EPSG code from it. Fol
 
 [[/images/read_EPSG_conclude.png|read_EPSG_conclude]]
 
-After that, you can readly import the raster used for select the EPSG to GRASS environment. If you click "No", then we can import you raster easily as follows. See below.
+Done! Now you created a GRASS GIS location!
+
+## Import your maps into GRASS (your own SIG data)
+
+### Import maps right after creating the location
+
+After creating a GRASS project, you can readily import the raster used for selecting the EPSG to GRASS environment. If you click "No", then you can also import your rasters easily - see below.
 
 [[/images/wanna_import.png|wanna_import]]
 
-Now you can star your GRASS session 👍 
+### Importing data within a GRASS session
+
+First you can start your GRASS session by pressing the START GRASS button.
 
 [[/images/enter_grass.png|enter_grass]]
 
-## Importing data in a grass session
-
-Now that you opened a grass session, see how GRASS-GIS looks like:
+Now that you opened a grass session, see how GRASS-GIS looks like. Basically you have thee windows - a shell terminal, in which you can run GRASS procedures through command line; and two Graphical User Interface windows:
 
 [[/images/grass_looks_like.png|grass_looks_like]]
 
@@ -84,13 +77,15 @@ And finally, click on "Import"
 
 Follow the next session to visualize your imported map(s) in GRASS display with our example data.
 
+If you want more information on importing maps into GRASS, have a look at [this](https://grass.osgeo.org/grass70/manuals/r.in.gdal.html) and [this](https://grasswiki.osgeo.org/wiki/Importing_data).
+
+**Observation: Make sure that your imported maps are in a projected coordinate reference system (CRS), in which distances are measured in meters, so that areas and distances are calculated in a meaningful way by LSMetrics.**
+
 ## GRASS database for testing
 
-To make your life easier, we make available a GRASS db test file with two raster images. Select the file grassdb_test and **Start GRASS session** as follows
+To make your life easier, we make available a GRASS database with two raster images, for testing. Select the file grassdb_test and **Start GRASS session** as follows:
 
 [[/images/1_load_location.png|1_load_location]]
-
-<** acho que aqui vale a pena colocar os dois mapas (plots) e descrever de onde eles vieram... começa que eu completo. Re: Assim??**>
 
 Note that you can display the maps either by coding or by clicking. If you choose clicking, then follow the steps to visualize out both example data:
 
@@ -104,7 +99,7 @@ Choose the Rio Claro raster map:
 
 [[/images/ok_rio_claro.png|ok_rio_claro]]
 
-Now see below how the example maps will appear in GRASS display
+Now see below how the example maps will appear in GRASS display:
 
 São João, State of Rio de Janeiro
 
@@ -114,16 +109,16 @@ Rio Claro map, State of São Paulo
 
 [[/images/display_rio_claro.png|display_rio_claro]]
 
-Now see the code for loading the already existent example data:
+Now see the code for showing the already existent example data:
 
-´d.rast map=APA_Sao_Joao_RJ_cut_SIRGAS_UTM23S@PERMANENT´
+`d.rast map=APA_Sao_Joao_RJ_cut_SIRGAS_UTM23S@PERMANENT`
 
-´d.rast map=SP_RioClaro_use_raster@PERMANENT´
+`d.rast map=SP_RioClaro_use_raster@PERMANENT`
 
 
 ## Run LSMetrics
 
-Now, it is time to use the package itself. Use the GRASS terminal (the black screen) to start LSMetrics. First change to LSMetrics directory and run it using python:
+Now, it is finally time to use the package itself. Use the GRASS terminal (the black screen) to start LSMetrics. First change to LSMetrics directory and run it using python:
 
 ```bash
 # Change to the code directory where you saved the program (with the version of LSMetrics you want to use)
@@ -148,6 +143,6 @@ Now take a look at the Windows GUI (the GUI may be slightly different on differe
 
 ### Notes on screen resolution
 
-If the GUI does not appear completely in your screen, check your screen resolution (at least 900) and your percent of text display (up to **125%**) so that the program window entirely appears.
-(we'll solve that soon!)
+If the GUI does not appear completely in your screen, check your screen resolution (at least 900 pixels in the vertical direction) and your percent of text display (up to **125%**) so that the program window entirely appears.
+(we'll solve that soon!).
 
