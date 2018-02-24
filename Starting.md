@@ -29,20 +29,20 @@ Click on New Location wizard as follows:
 
 Browse the file containing the rasters of interest:
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/where_is_your_gis_data.png)
+<!--
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/where_is_your_gis_data.png) -->
+[[/images/where_is_your_gis_data.png]]) 
 
 Choose a simple name for your Location (Here we keep as the default newLocation). 
 **Don´t use spaces on the name, nor special characters!!!!!!!!!**
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/name_location.png)
+[[/images/name_location.png]]) 
 
 Now it´s time to select your working EPSG, which is basically the [spatial reference system](https://en.wikipedia.org/wiki/Spatial_reference_system) you data have. If you don´t know which one is it, figure it out [here](http://spatialreference.org/ref/epsg/).
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/select_EPSG.png)
+[[/images/select_EPSG.png]]) 
 
-
-
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/define_EPSG.png)
+[[/images/define_EPSG.png]]) 
 
 You also can easily read the right spatial references system from a georeference file.
 
