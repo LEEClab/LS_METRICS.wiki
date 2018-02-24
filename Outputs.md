@@ -14,8 +14,8 @@ Take a look on the output sufixes of file names for our example data:
 
 Metric | Sufix of file name 
 --- | --- 
-#### _HABMAT_0060m_fid | FID of structural elements map
-#### _HABMAT_0060m_fragment_AreaHA | Fragment area in hectars
+_HABMAT_0060m_fid | FID of structural elements map
+_HABMAT_0060m_fragment_AreaHA | Fragment area in hectars
 #### _HABMAT_0100m_func_connect_AreaHA | Functional connected area in hectars using a 100 crossing distance
 #### _HABMAT_0060m_structural_connectivity | Classification of structural elements with a 60 m edge depth
 #### _0100m_func_connect_AreaHA | Functional connected area in hectars using a 100 crossing distance
