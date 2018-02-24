@@ -1,14 +1,16 @@
 After LSMetrics runs, you will see in your screen the following message, with a sound:
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/5_calculations_finished.png)
+[[/images/5_calculations_finished.png|5_calculations_finished]]
 
 By default, LSMetrics outputs are raster maps in ".tiff" format. 
 
 If you choose all metrics, you will see them in the output file you´ve chosen before.
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/6_output_files.png)
+[[/images/6_output_files.png|6_output_files]]
 
-Take a look on the output file names for our example data:
+Next, we are going to briefly present a layout of each landscape metrics outputs, together with their sufix file names and query results in printscreens of GRASS GIS displays.
+
+Take a look on the output sufixes of file names for our example data:
 
 #### _HABMAT_0060m_fid
 #### _HABMAT_0060m_fragment_AreaHA
