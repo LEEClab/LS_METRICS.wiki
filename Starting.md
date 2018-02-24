@@ -18,24 +18,40 @@ daria para mostrar pela linha de comando (sem print, só usando comando aqui mes
 
 To work with your own GIS data, you must create a location with an EPSG that is similar to your data´s. For example, if your rasters are in UTM 23 South projection with a SIRGAS 2000 datum, your GRASS location should be exactly on this projection. Follow the next steps to create a projection and import a raster map, so you can run LSMetrics with your own data.
 
+Click on New Location wizard as follows:
 
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/new.png)
 
+Browse the file containing the rasters of interest:
+
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/where_is_your_gis_data.png)
+
+Choose a simple name for your Location (Here we keep as the default newLocation). 
+**Don´t use spaces on the name, nor special characters!!!!!!!!!**
 
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/name_location.png)
 
+Now it´s time to select your working EPSG, which is basically the [spatial reference system](https://en.wikipedia.org/wiki/Spatial_reference_system) you data have. If you don´t know which one is it, figure it out [here](http://spatialreference.org/ref/epsg/).
+
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/select_EPSG.png)
+
+
 
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/define_EPSG.png)
 
+You also can easily read the right spatial references system from a georeference file.
+
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/read_projection.png)
+
+Just find the file in you computer and GRASS will get the EPSG code from it. Follow the steps:
 
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/read_EPSG_from_file.png)
 
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/read_EPSG_next.png)
 
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/read_EPSG_conclude.png)
+
+After that, you can readly import the raster used for select the EPSG to GRASS environment. If you click "No", then we can import you raster easily as follows. See below.
 
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/wanna_import.png)
 
@@ -44,6 +60,7 @@ Now you can star your GRASS session 👍
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/enter_grass.png)
 
 
+## Importing data in a grass session
 
 
 
