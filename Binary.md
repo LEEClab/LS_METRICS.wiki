@@ -8,3 +8,5 @@ Most indices caluculated by LSMetrics are currently based on binary class (habit
 Binary maps are useful to investigate classes of interest and their metrics. See examples below:
 
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/binary_maps.png)
+
+
