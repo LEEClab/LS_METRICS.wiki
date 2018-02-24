@@ -1,6 +1,11 @@
+See the charts and brief explanation of each metric below:
+
 ### Map of distance from edges
 
-The output value of each pixel will represent the distance of this pixel to the nearest edge.
+The output value of each pixel will represent the distance of this pixel to the nearest edge. 
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/edge_dist.png)
+
 
 ### Classify edge/core/matrix
 
