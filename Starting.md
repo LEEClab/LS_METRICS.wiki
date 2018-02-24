@@ -46,43 +46,41 @@ Now it´s time to select your working EPSG, which is basically the [spatial refe
 
 You also can easily read the right spatial references system from a georeference file.
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/read_projection.png)
+[[/images/read_projection.png|read_projection]]
 
 Just find the file in you computer and GRASS will get the EPSG code from it. Follow the steps:
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/read_EPSG_from_file.png)
+[[/images/read_EPSG_from_file.png|read_EPSG_from_file]]
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/read_EPSG_next.png)
+[[/images/read_EPSG_next.png|read_EPSG_next]]
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/read_EPSG_conclude.png)
+[[/images/read_EPSG_conclude.png|read_EPSG_conclude]]
 
 After that, you can readly import the raster used for select the EPSG to GRASS environment. If you click "No", then we can import you raster easily as follows. See below.
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/wanna_import.png)
+[[/images/wanna_import.png|wanna_import]]
 
 Now you can star your GRASS session 👍 
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/enter_grass.png)
-
-
+[[/images/enter_grass.png|enter_grass]]
 
 ## Importing data in a grass session
 
 Now that you opened a grass session, see how GRASS-GIS looks like:
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/grass_looks_like.png)
+[[/images/grass_looks_like.png|grass_looks_like]]
 
 Let´s import your raster data using the function r.in.gdal, but clicking:
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/import_raster_data.png)
+[[/images/import_raster_data.png|import_raster_data]]
 
 Where is your raster data? Browse to import:
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/browse_to_import.png)
+[[/images/browse_to_import.png|browse_to_import]]
 
 And finally, click on "Import"
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/import.png)
+[[/images/import.png|import]]
 
 Follow the next session to visualize your imported map(s) in GRASS display with our example data.
 
@@ -90,32 +88,31 @@ Follow the next session to visualize your imported map(s) in GRASS display with 
 
 To make your life easier, we make available a GRASS db test file with two raster images. Select the file grassdb_test and **Start GRASS session** as follows
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/1_load_location.png)
+[[/images/1_load_location.png|1_load_location]]
 
 <** acho que aqui vale a pena colocar os dois mapas (plots) e descrever de onde eles vieram... começa que eu completo. Re: Assim??**>
 
 Note that you can display the maps either by coding or by clicking. If you choose clicking, then follow the steps to visualize out both example data:
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/add_raster_map_layer.png)
+[[/images/add_raster_map_layer.png|add_raster_map_layer]]
 
 Choose the São João raster map:
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/ok_sao_joao.png)
+[[/images/ok_sao_joao.png|ok_sao_joao]]
 
 Choose the Rio Claro raster map:
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/ok_rio_claro.png)
+[[/images/ok_rio_claro.png|ok_rio_claro]]
 
 Now see below how the example maps will appear in GRASS display
 
 São João, State of Rio de Janeiro
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/display_sao_joao.png)
-
+[[/images/display_sao_joao.png|display_sao_joao]]
 
 Rio Claro map, State of São Paulo
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/display_rio_claro.png)
+[[/images/display_rio_claro.png|display_rio_claro]]
 
 Now see the code for loading the already existent example data:
 
@@ -147,11 +144,10 @@ cd "D:/LS_METRICS/_LSMetrics_v1_0_0"
 
 Now take a look at the Windows GUI (the GUI may be slightly different on different operational systems, but is expected to run the same way):
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/LSMetrics_GUI_win_low_res.png)
-
+[[/images/LSMetrics_GUI_win_low_res.png|LSMetrics_GUI_win_low_res]]
 
 ### Notes on screen resolution
 
-If the GUI does not appear completely in your screen, check your screen resolution (at least 900) and your percent of text display (up to 125%) so that the program window entirely appears.
+If the GUI does not appear completely in your screen, check your screen resolution (at least 900) and your percent of text display (up to **125%**) so that the program window entirely appears.
 (we'll solve that soon!)
 
