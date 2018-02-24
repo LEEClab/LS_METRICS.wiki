@@ -2,38 +2,30 @@
 
 ## Prepare your input maps outside GRASS GIS
 
-<Re, aqui vc pode explicar que o mapa de input pode ser um ser mapa de uso ou binario. Aí vamos colocar as figuras do Felipe aqui, com os pixels com valores e sem, para deixar claro qual é a cara dos inputs. E podemos mostrar um exemplo real tb (tipo o mapa de Rio cAlro do nosso BD).
+LSMetrics input maps can be binary maps or non-binary land use maps. Binary maps contain "1" and "0" values; "1" represent a kind of habitat or land use of interest, while "0" represents all other land use classes. Non-binary maps can include different land use classes, such as different types of forests and matrices (pasture, highways). Each class is then assigned a integer code. For example, in the map shown below forest have code "6", pastures are "12", water equals "8", and roads equals "3". The user must to define the codes of each class of the land use map using GRASS GIS or any other GIS software, so that they can select the codes of their interest in LSMetrics.
 
-aqui eu tb sugiro vc escrever um pequeno texto dando exemplo de como classificar um imagem de satelite para criar um mapa de uso ou um mapa binario, e citando que isso pode ser feito tanto no GRASS como em outros pacotes QGIS, ARcGIS etc.
-
-pode ser?
-
-
-Sim, veja aqui. Coloquei um mapa do RJ aqui, depois substituímos pelos do Fe.> 
-
-LSMetrics input maps can be binary maps or non-binary land use maps. Binary maps contain "1" and "0" values. Non-binary maps can include different land use classes, such as different types of forests and matrices (pasture, highways). Each class is then assigned a code, an integer, which represents its meaning. Forests, for example, can be "6", pastures are "12" and water equals "8", as roads equals "3". It is the responsibility of the user to define the codes of each class, so that they can select the codes of their interest in LSMetrics.
-
-See in the figure below a land use raster representation with several classes, using as example a location in Rio de Janeiro, near the Reserva Biológica Poço das Antas.
+See in the figure below a land use raster representation with several classes, using as example a location in Rio de Janeiro, near the [Poço das Antas Biological Reserve](http://www.wikiparques.org/wiki/Reserva_Biol%C3%B3gica_Po%C3%A7o_das_Antas).
 
 <!---![sao_joao_layout](https://github.com/LEEClab/LS_METRICS/blob/master/images/sao_joao_layout.png) -->
 
 [[/images/sao_joao_layout.png|sao_joao_layout]]
 
-Now note that the codes are showed as integers. See the main codes meaning below:
+Note that the codes are showed as integers. See the main codes meaning below, in comparison with a satellite image for the same area:
 
 [[/images/sao_joao_classes.png|sao_joao_classes]]
-The example map of LS metrics also contains land use classes in the municipality of Rio Claro.
+
+The LS metrics repository also contains a map with land use classes in the municipality of Rio Claro, for testing purposes.
 
 Satellite images can be classified by image interpretation or automatic classification algorithms (supervised or unsupervised). If you need to map your study area, consider the following auxiliary readings and video:
 
-[QGIS tutorial by LEEC team](http://leec.eco.br/softwares.html)
+- [QGIS tutorial by LEEC team](http://leec.eco.br/softwares.html)
 
-[Supervised and unsupervised classification](http://www.igismap.com/image-classification-in-qgis-supervised-and-unsupervised-classification/)
+- [Supervised and unsupervised classification](http://www.igismap.com/image-classification-in-qgis-supervised-and-unsupervised-classification/)
 
-[Tutorial 1: Your First Land Cover Classification](https://www.youtube.com/watch?v=GFrDgQ6Nzqs&t=486s)
+- [Tutorial 1: Your First Land Cover Classification](https://www.youtube.com/watch?v=GFrDgQ6Nzqs&t=486s)
 
-There are many alternatives of land use maps and binary maps for different geographic regions. Take a look:
+There are many alternatives of land use maps and binary maps for different geographic regions. Take a look at some examples:
 
-[MapBiomas](http://mapbiomas.org)
+- [MapBiomas](http://mapbiomas.org)
 
-[GlobalForestWatch](http://www.globalforestwatch.org)
+- [Global Forest Watch](http://www.globalforestwatch.org)
