@@ -22,7 +22,10 @@ To work with your own GIS data, you must create a location with an EPSG that is 
 
 Click on New Location wizard as follows:
 
+[[/images/new.png]])
+<!--
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/new.png)
+-->
 
 Browse the file containing the rasters of interest:
 
