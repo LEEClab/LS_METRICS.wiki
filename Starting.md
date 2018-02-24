@@ -8,13 +8,44 @@ Open GRASS GIS and load or create your project location. If you do not know how 
 
 ** SERA QUE VALE A PENA FAZER UNS PRINTS E MOSTRAR COMO CONFIGURAR UM PROJETO GRASS? eu acho que sim... **
 
-## Import your maps into GRASS
+## Import your maps into GRASS (your own SIG data)
 
 After that, you should import your raster maps into GRASS environment. Have a look at [this](https://grass.osgeo.org/grass70/manuals/r.in.gdal.html) and [this](https://grasswiki.osgeo.org/wiki/Importing_data).
 
-** SERA QUE VALE A PENA FAZER UNS PRINTS E MOSTRAR COMO importar? eu acho que sim... **
+<** SERA QUE VALE A PENA FAZER UNS PRINTS E MOSTRAR COMO importar? eu acho que sim... **
 daria para mostrar pela linha de comando (sem print, só usando comando aqui mesmo) e tb uns prints de como fazer isso pela interface do grass, só apertando botoes
-(colocar todos os prints em slides de ppt!)
+(colocar todos os prints em slides de ppt!)>
+
+To work with your own GIS data, you must create a location with an EPSG that is similar to your data´s. For example, if your rasters are in UTM 23 South projection with a SIRGAS 2000 datum, your GRASS location should be exactly on this projection. Follow the next steps to create a projection and import a raster map, so you can run LSMetrics with your own data.
+
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/new.png)
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/where_is_your_gis_data.png)
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/name_location.png)
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/select_EPSG.png)
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/define_EPSG.png)
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/read_projection.png)
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/read_EPSG_from_file.png)
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/read_EPSG_next.png)
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/read_EPSG_conclude.png)
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/wanna_import.png)
+
+Now you can star your GRASS session 👍 
+
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/enter_grass.png)
+
+
+
+
 
 ## GRASS database for testing
 
@@ -52,11 +83,6 @@ Now see the code for loading the already existent example data:
 ´d.rast map=APA_Sao_Joao_RJ_cut_SIRGAS_UTM23S@PERMANENT´
 
 ´d.rast map=SP_RioClaro_use_raster@PERMANENT´
-
-
-## Importing other rasters (your own SIG data)
-
-To work with your own GIS data, you must create a location with an EPSG that is similar to your data´s. For example, if your rasters are in UTM 23 South projection with a SIRGAS 2000 datum, your GRASS location should be exactly on this projection. Follow the next steps to create a projection and import a raster map, so you can run LSMetrics with your own data.
 
 
 ## Run LSMetrics
