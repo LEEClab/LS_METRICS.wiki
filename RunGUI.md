@@ -5,14 +5,11 @@ Here we briefly explain how to set some important parameters used in LSmetrics. 
 
 Select the input map(s) (see green arrow) and after you choose all the parameters that fit your analysis, you can click on "START CALCULATIONS". **Note that when choosing `Export`, the outputs of calculations will be exported to a file chosen by the user.**
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/ls_metrics_tick_all_metrics.png)
-
+[[/images/ls_metrics_tick_all_metrics.png|ls_metrics_tick_all_metrics]]
 
 Then,  select the output directory where all the rasters with the chosen metrics will be saved, as follows.
 
-
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/7_output_directory_green.png)
-
+[[/images/7_output_directory_green.png|7_output_directory_green]]
 
 
 
