@@ -1,6 +1,8 @@
+<!--
 <p align="center"> 
   <img src="https://github.com/LEEClab/LS_METRICS/blob/master/images/LSMetrics_logo_low_res.png">
 </p>
+-->
 
 [[/images/LSMetrics_logo_low_res.png|Logo LSMetrics]]
 
