@@ -6,5 +6,14 @@ Most indices caluculated by LSMetrics are currently based on binary class (habit
 
 Binary maps are useful to investigate classes of interest and their metrics. See examples below:
 
+This is an example of land use map that was transformed in a binary habitat map from specific codes for habitat classes (values from 15 to 20). 
+
+[[/images/land_use_to_binary.png|land_use_to_binary]]
+
+A classic representation of binary maps. In the first, "1" values represent the matrix 
+
 [[/images/binary_maps.png|binary_maps]]
+
+
+
 
