@@ -85,9 +85,9 @@ Follow the next session to visualize your imported map(s) in GRASS display with 
 
 To make your life easier, we make available a GRASS db test file with two raster images. Select the file grassdb_test and **Start GRASS session** as follows
 
-<img src="images/1_load_location.png"/>
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/1_load_location.png)
 
-** acho que aqui vale a pena colocar os dois mapas (plots) e descrever de onde eles vieram... começa que eu completo **
+<** acho que aqui vale a pena colocar os dois mapas (plots) e descrever de onde eles vieram... começa que eu completo. Re: Assim??**>
 
 Note that you can display the maps either by coding or by clicking. If you choose clicking, then follow the steps to visualize out both example data:
 
