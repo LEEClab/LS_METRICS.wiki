@@ -6,9 +6,9 @@ LSMetrics runs within GRASS GIS and uses many of its modules and functionalities
 
 LSMetrics was developed and runs inside GRASS GIS environment, version 7.2.x. Thus, we strongly recommend the use of one of these GRASS versions. It is possible to download this software at the [GRASS GIS website](https://grass.osgeo.org/).
 
-<p align="center"> 
+'''<p align="center"> 
   <img src="https://github.com/LEEClab/LS_METRICS/blob/master/images/install_grass_gis.png">
-</p>
+</p>'''
 
 [[/images/install_grass_gis.png|install_grass_gis]]
 
