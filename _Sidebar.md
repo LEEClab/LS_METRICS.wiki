@@ -15,11 +15,11 @@
     7. [pids and fids](pidsf)
 
 6. [LSMetrics outputs](Outputs)
-    1. [Structural connectivity](Structural)
-    2. [Functional connectivity](Functional)
-    3. [Edge, Habitat, and Core area](Amount)
-    4. [Diversity](Diversity)
-    5. [pids and fids](pids)
+    1. [Outputs of Structural connectivity](Structural)
+    2. [Outputs of Functional connectivity](Functional)
+    3. [Outputs of Edge, Habitat, and Core area](Amount)
+    4. [Outputs of Diversity](Diversity)
+    5. [Outputs of pids and fids](pids)
 
 6. [PDF manual](https://github.com/LEEClab/LS_CORRIDORS/blob/master/Tutorial_LSCorridors_v1_0_0_2016_06_d01.pdf)
 
