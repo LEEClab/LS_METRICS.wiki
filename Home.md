@@ -2,6 +2,8 @@
   <img src="https://github.com/LEEClab/LS_METRICS/blob/master/images/LSMetrics_logo_low_res.png">
 </p>
 
+[[/images/LSMetrics_logo_low_res.png|Logo LSMetrics]]
+
 Welcome to the LSMetrics wiki! 
 
 LandScape Metrics (LSMetrics) is a free and open-source package that calculates landscape connectivity and other ecologically-scaled landscape metrics. It is intended to be used as a tool for environmental research as well as for landscape management, conservation, and restoration. It uses land use or binary class (e.g., habitat/non-habitat) maps to calculate metrics of structural and functional connectivity, edge-based landscape metrics, and landscape diversity indices. It incorporates edge depth and the capacity of organisms on crossing gaps between habitat patches to re-classify and calculate metrics considering the landscape at the perspective of different species and functional groups. Besides, metrics are spatially explicit and may be assessed at multiple scales.
