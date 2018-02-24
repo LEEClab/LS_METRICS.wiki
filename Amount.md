@@ -20,7 +20,7 @@ Percentage of habitat and edge within a search radius (Window size parameter), g
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/core_perc.png)
 
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/core_perc.png)
+![](https://github.com/LEEClab/LS_METRICS/blob/master/images/edge_perc.png)
 
 #### Edge depths
 
