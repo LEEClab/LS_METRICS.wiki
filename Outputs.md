@@ -12,29 +12,31 @@ Next, we are going to briefly present a layout of each landscape metrics outputs
 
 Take a look on the output sufixes of file names for our example data:
 
-#### _HABMAT_0060m_fid
-#### _HABMAT_0060m_fragment_AreaHA
-#### _HABMAT_0100m_func_connect_AreaHA
-#### _HABMAT_0060m_structural_connectivity
-#### _0100m_func_connect_AreaHA
-#### _0100m_func_connect_complete_AreaHA
-#### _0100m_func_connect_complete_pid
-#### _0100m_func_connect_pid
-#### _0100m_functional_connectivity
-#### _HABMAT_CORE_0060m
-#### _HABMAT_CORE_0060m_AreaHA
-#### _HABMAT_0060m_pct_1000m
-#### _HABMAT_CORE_0060m_pid
-#### _HABMAT_diversity_1000m_pielou_size_101
-#### _HABMAT_diversity_1000m_shannon_size_101
-#### _HABMAT_diversity_1000m_simpson_size_101
-#### _HABMAT_EDGE_0060m
-#### _HABMAT_EDGE_0060m_AreaHA
-#### _HABMAT_EDGE_0060m_pct_1000m
-#### _HABMAT_EDGE_0060m_pid
-#### _HABMAT_EDGE_DIST
-#### _HABMAT_habitat_pct_1000m
-#### _HABMAT_MECO_0060m
-#### _HABMAT_patch_AreaHA
-#### _HABMAT_pid
+Metric | Sufix of file name 
+--- | --- 
+#### _HABMAT_0060m_fid | FID of structural elements map
+#### _HABMAT_0060m_fragment_AreaHA | Fragment area in hectars
+#### _HABMAT_0100m_func_connect_AreaHA | Functional connected area in hectars using a 100 crossing distance
+#### _HABMAT_0060m_structural_connectivity | Classification of structural elements with a 60 m edge depth
+#### _0100m_func_connect_AreaHA | Functional connected area in hectars using a 100 crossing distance
+#### _0100m_func_connect_complete_AreaHA | Complete functionally connected area in hectars using a 100 window
+#### _0100m_func_connect_complete_pid | PIDs of Complete functionally connected area in hectars using a 100 window
+#### _0100m_func_connect_pid | PIDs of clumps for functional connectivity using a 100 m crossing distance
+#### _0100m_functional_connectivity | Functional connectivity using a 100 m crossing distance
+#### _HABMAT_CORE_0060m | Core area binary map using a 60 m edge depth
+#### _HABMAT_CORE_0060m_AreaHA | Core area in hectars
+#### _HABMAT_0060m_pct_1000m | Proportion of habitat using a 1000 m window size and a 60 m edge depth
+#### _HABMAT_CORE_0060m_pid | Patch identification of core areas using a 60 m edge depth value
+#### _HABMAT_diversity_1000m_pielou_size_101 | Landscape diversity using Pielou´s algorithm and a 1000 m window size
+#### _HABMAT_diversity_1000m_shannon_size_101 | Landscape diversity using Shannon´s algorithm and a 1000 m window size
+#### _HABMAT_diversity_1000m_simpson_size_101 | Landscape diversity using Simpson´s algorithm and a 1000 m window size
+#### _HABMAT_EDGE_0060m  | Edge area binary map using a 60 m edge depth
+#### _HABMAT_EDGE_0060m_AreaHA | Edge area map using a 60 m edge depth
+#### _HABMAT_EDGE_0060m_pct_1000m| Proportion of edge using a 60 m edge depth
+#### _HABMAT_EDGE_0060m_pid | Identification of edge cumps using a 60 m edge depth
+#### _HABMAT_EDGE_DIST | Map of distances from edge
+#### _HABMAT_habitat_pct_1000m | Proportion of habitat using a 1000 m window size
+#### _HABMAT_MECO_0060m | ????
+#### _HABMAT_patch_AreaHA | Patch area of the habitat matrix map
+#### _HABMAT_pid  | Patch identification of the habitat matrix map
 
