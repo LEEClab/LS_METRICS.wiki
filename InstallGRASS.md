@@ -10,6 +10,8 @@ LSMetrics was developed and runs inside GRASS GIS environment, version 7.2.x. Th
   <img src="https://github.com/LEEClab/LS_METRICS/blob/master/images/install_grass_gis.png">
 </p>
 
+[[/images/install_grass_gis.png|install_grass_gis]]
+
 ### MS Windows
 
 GRASS GIS is available for different versions of Windows. Download the `.exe` file and install it in your computer. Alternativelly, you may download the [OSGeo4W package](https://trac.osgeo.org/osgeo4w/), which includes QGIS, GDAL, GRASS and other GIS tools. More information on GRASS installation on Windows can be found [here](https://grass.osgeo.org/download/software/ms-windows/).
