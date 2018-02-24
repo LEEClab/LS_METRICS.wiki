@@ -9,7 +9,7 @@ Select the input map(s) (see green arrow) and after you choose all the parameter
 
 
 Then,  select the output directory where all the rasters with the chosen metrics will be saved, as follows.
-
+**Note that when choosing `Export`, the outputs of calculations will be exported to a file chosen by the user.**
 
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/7_output_directory_green.png)
 
