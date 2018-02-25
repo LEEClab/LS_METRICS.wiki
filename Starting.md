@@ -18,9 +18,9 @@ Browse the file containing the rasters of interest:
 
 <!--
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/where_is_your_gis_data.png) -->
-[[/images/where_is_your_gis_data.png]]) 
+[[/images/where_is_your_gis_data.png]] 
 
-Choose a simple name for your Location (Here we keep as the default newLocation):    
+Choose a simple name for your Location (Here we keep as the default **newLocation**):    
 **(Please avoid using spaces and special characters on the name of the location!!!)**
 
 [[/images/name_location.png]]) 
@@ -101,11 +101,11 @@ Choose the Rio Claro raster map:
 
 Now see below how the example maps will appear in GRASS display:
 
-São João, State of Rio de Janeiro
+São João, State of Rio de Janeiro:
 
 [[/images/display_sao_joao.png|display_sao_joao]]
 
-Rio Claro map, State of São Paulo
+Rio Claro map, State of São Paulo:
 
 [[/images/display_rio_claro.png|display_rio_claro]]
 
@@ -118,7 +118,7 @@ Now see the code for showing the already existent example data:
 
 ## Run LSMetrics
 
-Now, it is finally time to use the package itself. Use the GRASS terminal (the black screen) to start LSMetrics. First change to LSMetrics directory and run it using python:
+Now it is finally time to use the package itself. Use the GRASS terminal (the black screen) to start LSMetrics. First change to LSMetrics directory and run it using python:
 
 ```bash
 # Change to the code directory where you saved the program (with the version of LSMetrics you want to use)
