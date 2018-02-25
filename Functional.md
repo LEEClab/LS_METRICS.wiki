@@ -6,7 +6,7 @@ The amount of area functionally connected to a habitat patch, given a gap crossi
 
 [[/images/funct_connec_60m_v1_q.png]]
 
-FIDs 
+#### FIDs 
 
 [[/images/fid_60m_v1.png]]
 
@@ -22,7 +22,7 @@ Query results
 
 [[/images/funct_con_area_60m_v1_q.png]]
 
-PIDs for Functionally connected area
+#### PIDs for Functionally connected area
 
 [[/images/funct_con_area_pid_60m_v1.png]]
 
@@ -30,19 +30,19 @@ PIDs for Functionally connected area
 
 ### Complete functional connected area
 
-**_func_connect_complete_AreaHA**
-
-**_0100m_func_connect_complete_pid**
-
-**_0000m_func_connect_complete_pid_habitat**
 
 The total amount of habitat functionally available for any species, given a gap crossing capability. We do all the steps for the “Functional connectivity” calculation, but do not subtract the patch size from the clump size. 
+
+**_func_connect_complete_AreaHA**
+
 
 [[/images/funct_con_area_complete_60m_v1.png]]
 
 [[/images/funct_con_area_complete_60m_v1_q.png]]
 
-PIDs of complete functional connected area
+#### PIDs of complete functional connected area
+**_0100_func_connect_complete_pid**
+
 
 [[/images/funct_con_area_complete_pid_60m_v1.png]]
 
