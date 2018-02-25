@@ -10,6 +10,8 @@ The output value of each pixel will represent the distance of this pixel to the 
 
 [[/images/edge_dist_3d.png|edge_dist]]
 
+Query results are below:
+
 [[/images/edge_dist_3d_q.png|edge_dist]]
 
 
@@ -19,6 +21,8 @@ The output value of each pixel will represent the distance of this pixel to the 
 Considering a specified Edge depth, this metric classifies the pixels as belonging to three categories: edge, core and matrix. How species really use habitat area would be represented by the core area, since many species have limitations on using edges or less quality areas than their preferred habitat.
 
 [[/images/meco_60m.png]]
+
+Query results are below:
 
 [[/images/meco_60m_q.png]]
 
@@ -30,6 +34,8 @@ In the core binary map, core are will be set as value "1".
 
 [[/images/core_bin_60m.png]]
 
+Query results are below:
+
 [[/images/core_bin_60m_q.png]]
 
 #### Edge binary maps
@@ -37,6 +43,8 @@ In the core binary map, core are will be set as value "1".
 In the edge binary maps, edge are will be set as value "1".
 
 [[/images/edge_bin_60m.png]]
+
+Query results are below:
 
 [[/images/edge_bin_60m_q.png]]
 
@@ -48,11 +56,15 @@ Percentage of habitat and edge within a search radius (Window size parameter), g
 
 [[/images/prop_core_60m_1000m.png]]
 
+Query results are below:
+
 [[/images/prop_core_60m_1000m_q.png]]
 
 **_HABMAT_EDGE_0060m_pct_1000m**
 
 [[/images/prop_edge_60m_1000m.png]]
+
+Query results are below:
 
 [[/images/prop_edge_60m_1000m_q.png]]
 
@@ -65,11 +77,15 @@ Given edge and core areas were identified, contiguous cells are clumped into edg
 
 [[/images/core_bin_60m.png]]
 
+Query results are below:
+
 [[/images/core_bin_60m_q.png]]
 
 **_HABMAT_CORE_0060m_pid**
 
 [[/images/core_pid_60m.png]]
+
+Query results are below:
 
 [[/images/core_pid_60m_q.png]]
 
@@ -77,11 +93,15 @@ Given edge and core areas were identified, contiguous cells are clumped into edg
 
 [[/images/edge_clump_area_60m.png]]
 
+Query results are below:
+
 [[/images/edge_clump_area_60m_q.png]]
 
 **_HABMAT_EDGE_0060m_pid**
 
 [[/images/edge_pid_v2.png]]
+
+Query results are below:
 
 [[/images/edge_pid_v2_q.png]]
 
