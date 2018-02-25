@@ -6,6 +6,8 @@ See this binary map of Rio Claro based on forest classes (not necessarily native
 
 [[/images/binary_map.png|binary_map]]
 
+Query results are below:
+
 [[/images/binary_map.png|binary_map_q]]
 
 ### Patch size map
@@ -16,7 +18,7 @@ Summed area of one or more fragments connected by structural corridors (includin
 
 [[/images/patch_size_v1.png]]
 
-Query
+See query results below:
 
 [[/images/patch_size_v1_q.png]]
 
@@ -29,7 +31,7 @@ Area (given in ha) of any structurally isolated fragment, of any size, or the ar
 
 [[/images/fraament_size_60m_v1.png]]
 
-Query 
+Query results are below:
 
 [[/images/fragment_size_60m_v1_q.png]]
 
@@ -42,6 +44,8 @@ Difference (given in ha) between the Patch size and the Fragment size metrics; w
 
 [[/images/struct_connect_60m_v1.png]]
 
+Query results are below:
+
 [[/images/struct_connect_60m_v1_q.png]]
 
 
@@ -52,6 +56,8 @@ Difference (given in ha) between the Patch size and the Fragment size metrics; w
 Proportion of the target landscape classes considering a selected window size.
 
 [[/images/prop_habitat_1000m_v3.png]]
+
+Query results are below:
 
 [[/images/prop_habitat_1000m_v3_q.png]]
 
