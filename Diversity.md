@@ -5,26 +5,16 @@ After choosing the codes for habitat, the user must choose the window size that 
 
 ### Shannon
 
-**_diversity_1000m_shannon_size_101**
-
 Given an extent value (or a list of values), the diversity around each pixel is calculated by computing the proportion pi of each land use inside a window of such an extent and calculating the Shannon index from it (Magurran 2004). Therefore, the landscape diversity around a pixel depends on the number of different land use classes around it and on the amount of each class.
 
-### Simpson´s diversity (Simpson 1949) 
-
-**_diversity_1000m_simpson_size_101**
+### Simpson´s diversity [(Simpson, 1949)](https://www.nature.com/articles/163688a0) 
 
 Diversity is based on the probability that two interacting individuals of a population belong to the same species. In our case, 2 patches belonging to the same land use class
 
-### Pielou´s evenness (Pielou 1966)
-
-**_diversity_1000m_pielou_size_101**
+### Pielou´s evenness [(Pielou, 1966)](https://www.sciencedirect.com/science/article/pii/0022519366900130)
 
 This index compares the measured diversity to the corresponding maximum value in landscape.
 
-### Renyi
+### Renyi [(Rényi, 1961)](https://projecteuclid.org/euclid.bsmsp/1200512181)
 
-(check) 
-
-**_diversity_1000m_renyi_size_101**
-
-Alpha of example is set as 0,05. 
+The Rényi entropy is a generalization of the Shannon´s diversity index. Alpha of example is set as 0,05. 
