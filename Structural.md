@@ -1,12 +1,18 @@
+Here we will show the outputs of each metric and a print of their Query results in GRASS GIS display.
 
+### Create Binary map
 
-### Patch size
+See this binary map of Rio Claro based on forest classes (not necessarily native forest).
+
+[[/images/binary_map.png|binary_map]]
+
+### Patch size map
 
 **_patch_AreaHA**
 
 Summed area of one or more fragments connected by structural corridors (including the area of the corridors connecting them); if there are no fragments connected to the fragment in question, the value of this metric is equal to “fragment size”;
 
-### Fragment size
+### Fragment size map
 
 **_0060m_fragment_AreaHA**
 
@@ -22,7 +28,7 @@ Difference (given in ha) between the Patch size and the Fragment size metrics; w
 
 **_habitat_pct_1000m**
 
-Proportion of the target landscape classes.
+Proportion of the target landscape classes considering a selected window size.
 
 #### How to choose the window size?
 
