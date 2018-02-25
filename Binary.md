@@ -8,7 +8,7 @@ Binary maps are useful to investigate classes of interest and their metrics. See
 
 This is an example of land use map that was transformed in a binary habitat map from specific codes for habitat classes (values from 15 to 20). 
 
-[[/images/land_use_to_binary_map.png]]
+[[/images/land_use_to_binary.png]]
 
 A classic representation of binary maps. In the first, "1" (yellow) values represent the matrix, on the second the "1" (yellow) values represent the habitat areas.
 
