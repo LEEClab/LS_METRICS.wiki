@@ -6,11 +6,20 @@ See this binary map of Rio Claro based on forest classes (not necessarily native
 
 [[/images/binary_map.png|binary_map]]
 
+[[/images/binary_map.png|binary_map_q]]
+
 ### Patch size map
 
 **_patch_AreaHA**
 
 Summed area of one or more fragments connected by structural corridors (including the area of the corridors connecting them); if there are no fragments connected to the fragment in question, the value of this metric is equal to “fragment size”;
+
+[[/images/patch_size_v1.png]]
+
+Query
+
+[[/images/patch_size_v1_q.png]]
+
 
 ### Fragment size map
 
@@ -18,11 +27,23 @@ Summed area of one or more fragments connected by structural corridors (includin
 
 Area (given in ha) of any structurally isolated fragment, of any size, or the area of a fragment connected to another fragment by a structural corridor. Structural corridors are identified as parts of fragments with a width smaller than two times the specified edge depth;
 
+[[/images/fraament_size_60m_v1.png]]
+
+Query 
+
+[[/images/fragment_size_60m_v1_q.png]]
+
+
 ### Structural connectivity
 
 **_0060m_structural_connectivity**
 
-Difference (given in ha) between the Patch size and the Fragment size metrics; when a patch has only one fragment, its structural connectivity will be zero;
+Difference (given in ha) between the Patch size and the Fragment size metrics; when a patch has only one fragment, its structural connectivity will be zero.
+
+[[/images/struct_connect_60m_v1.png]]
+
+[[/images/struct_connect_60m_v1_q.png]]
+
 
 ### Proportion of habitat
 
@@ -30,7 +51,13 @@ Difference (given in ha) between the Patch size and the Fragment size metrics; w
 
 Proportion of the target landscape classes considering a selected window size.
 
+[[/images/prop_habitat_1000m_v3.png]]
+
+[[/images/prop_habitat_1000m_v3_q.png]]
+
+
 #### How to choose the window size?
 
 The user must decide which window size will be used to calculate metrics. It corresponds to search extent from each pixel where the calculations will be applied. It can be based on the extent of landscape perception of the target species, process or groups analyzed. It is given in meters.
+
 
