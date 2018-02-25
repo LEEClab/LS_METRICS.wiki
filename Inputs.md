@@ -14,7 +14,7 @@ Note that the codes are showed as integers. See the main codes meaning below, in
 
 [[/images/sao_joao_classes.png|sao_joao_classes]]
 
-The LS metrics repository also contains a map with land use classes in the municipality of Rio Claro, for testing purposes.
+The LS metrics repository also contains a map with land use classes in the municipality of Rio Claro, for testing purposes. We used Rio Claro map to run the examples in the Output links.
 
 Satellite images can be classified by image interpretation or automatic classification algorithms (supervised or unsupervised). If you need to map your study area, consider the following auxiliary readings and video:
 
