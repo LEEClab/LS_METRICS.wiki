@@ -6,6 +6,7 @@ Alternatively, you can run the selected metrics for multiple input maps in a sin
 - APA_Rio_Sao_Joao_tif
 - SP_RioClaro_North_tif
 - SP_RioClaro_South
+
 In this case, as some of the maps have sequences of characters in common (e.g., "tif" between the first two, and "SP_RioClaro" between the last two maps), you can choose which ones to use as LSMetrics input using that.
 For running the calculations for a sequence of rasters with a string common pattern in raster file name, you must use the symbol "*" (asterisk). For example, in the white box of LSmetrics (`Pattern`):
 - if the file names' common pattern is all that starts with "SP", put: `SP*` (see the image below);
