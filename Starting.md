@@ -105,9 +105,14 @@ São João, State of Rio de Janeiro:
 
 [[/images/display_sao_joao.png|display_sao_joao]]
 
-Rio Claro map, State of São Paulo:
+Rio Claro land use map, State of São Paulo:
 
-[[/images/display_rio_claro.png|display_rio_claro]]
+[[/images/land_use_map.png|land_use_map]]
+
+On GRASS GIS display, you can evaluate the pixel values using the `Query results` tool. Se below:
+
+[[/images/land_use_map_q.png|land_use_map_q]]
+
 
 Now see the code for showing the already existent example data:
 
