@@ -5,6 +5,9 @@ Note that only habitat patches will present patch identification in the general 
 
 [[/images/pid_v1.png|pid]]
 
+Query results are below:
+
+
 [[/images/pid_v1_q.png|query_pid]]
 
 
