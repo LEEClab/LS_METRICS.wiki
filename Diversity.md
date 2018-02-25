@@ -17,4 +17,4 @@ This index compares the measured diversity to the corresponding maximum value in
 
 ### Renyi [(Rényi, 1961)](https://projecteuclid.org/euclid.bsmsp/1200512181)
 
-The Rényi entropy is a generalization of the Shannon´s diversity index. Alpha of example is set as 0,05. 
+The Rényi entropy is a generalization of the Shannon´s diversity index. Alpha of example is set as 0.5. 
