@@ -8,9 +8,9 @@ See the charts and brief explanation of each metric below:
 
 The output value of each pixel will represent the distance of this pixel to the nearest edge. 
 
-[[/images/edge_dist.png|edge_dist]]
+[[/images/edge_dist_3d.png|edge_dist]]
 
-[[/images/edge_dist_q.png|edge_dist]]
+[[/images/edge_dist_3d_q.png|edge_dist]]
 
 
 ### Classify edge/core/matrix (MECO)
