@@ -4,11 +4,15 @@ The amount of area functionally connected to a habitat patch, given a gap crossi
 
 [[/images/funct_connec_60m_v1.png]]
 
+Query results are below:
+
 [[/images/funct_connec_60m_v1_q.png]]
 
 #### FIDs 
 
 [[/images/fid_60m_v1.png]]
+
+Query results are below:
 
 [[/images/fid_60m_v1_q.png]]
 
@@ -18,13 +22,15 @@ Represents the total amount of habitat area (in hectares) functionally available
 
 [[/images/funct_con_area_60m_v1.png]]
 
-Query results
+Query results are below:
 
 [[/images/funct_con_area_60m_v1_q.png]]
 
 #### PIDs for Functionally connected area
 
 [[/images/funct_con_area_pid_60m_v1.png]]
+
+Query results are below:
 
 [[/images/funct_con_area_pid_60m_v1_q.png]]
 
@@ -35,8 +41,11 @@ The total amount of habitat functionally available for any species, given a gap 
 
 **_func_connect_complete_AreaHA**
 
+Query results are below:
 
 [[/images/funct_con_area_complete_60m_v1.png]]
+
+Query results are below:
 
 [[/images/funct_con_area_complete_60m_v1_q.png]]
 
@@ -45,6 +54,8 @@ The total amount of habitat functionally available for any species, given a gap 
 
 
 [[/images/funct_con_area_complete_pid_60m_v1.png]]
+
+Query results are below:
 
 [[/images/funct_con_area_complete_pid_60m_v1_q.png]]
 
