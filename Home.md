@@ -4,7 +4,7 @@
 </p>
 -->
 
-[[/images/LSMetrics_logo_low_res.png|Logo LSMetrics]]
+[[/images/LSMetrics_logo_high_res.png|Logo LSMetrics]]
 
 Welcome to the LSMetrics wiki! 
 
