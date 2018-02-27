@@ -56,7 +56,7 @@ Niebuhr, B. B. S.; Martello, F.; Ribeiro, J. W.; Vancine, M. H.; Muylaert, R. L.
 * [`_LSMetrics_v1_0_0`](https://github.com/LEEClab/LS_METRICS/tree/master/_LSMetrics_v1_0_0): Here the main pieces of the LSMetrics code are located: 
    1. `LSMetrics_v1_0_0.py`: main script.
    2. `test_LSMetrics.py`: a Python script with the list of functions of LSMetrics and their usage as Python functions (outside GUI).
-   3. `r_diversity.py`: The [r.diversity GRASS module](https://grass.osgeo.org/grass74/manuals/addons/r.diversity.html) as python code, used to calculate landscape diversity indices in LSMetrics;.
+   3. `r_diversity.py`: The [r.diversity GRASS addon](https://grass.osgeo.org/grass74/manuals/addons/r.diversity.html) as python code, used to calculate landscape diversity indices in LSMetrics;.
 
 * [`previous_versions`](https://github.com/LEEClab/LS_METRICS/tree/master/previous_versions): Old versions of the code.
 * [`grassdb_test`](https://github.com/LEEClab/LS_METRICS/tree/master/grassdb_test): raster maps for testing. This includes:
