@@ -31,5 +31,7 @@ GRASS GIS is also available for other Linux distributions, but we have not teste
 
 ### MacOS
 
+For information on GRASS GIS installation on MacOS, take a look [here](https://grass.osgeo.org/download/software/mac-osx/).
+
 LSMetrics was not tested through the Graphical User Interface (GUI) in MacOS yet. If you want to do it, please tell us so that we can adapt the GUI slightly to it.
 However, LSMetrics package is expected to run in any MacOS platform through Python command line.
