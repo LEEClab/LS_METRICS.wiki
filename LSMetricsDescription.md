@@ -39,7 +39,7 @@ Edge-based metrics:
 * Proportion of core area
 * Area of clumps of edge and core areas
 
-Landscape diversity (through the [r.diversity GRASS add](https://grass.osgeo.org/grass74/manuals/addons/r.diversity.html)):
+Landscape diversity (through the [r.diversity GRASS addon](https://grass.osgeo.org/grass74/manuals/addons/r.diversity.html)):
 * Shannon
 * Simpson
 * Pielou
