@@ -3,7 +3,7 @@
 Open GRASS GIS and load or create your project location. If you do not know how to configure a project in GRASS, take a look [here](https://grass.osgeo.org/grass72/manuals/helptext.html). Here we show one way of creating a GRASS location.
 
 A GRASS location is a project that keeps all maps and spatial data cohesive under the same Datum and Projection. 
-To work with your own GIS data, you must create a location with an EPSG (a code that represent a combination of datum and projection) that is similar to your data's. For example, if your rasters are in UTM 23 South projection with a SIRGAS 2000 datum, your GRASS location should be exactly on this projection. Follow the next steps to create a projection and import a raster map, so you can run LSMetrics with your own data.
+To work with your own GIS data, you must create a location with an **EPSG** (a code that represent a combination of datum and projection) that is similar to your data's. For example, if your rasters are in UTM 23 South projection with a SIRGAS 2000 datum, your GRASS location should be exactly on this projection. Follow the next steps to create a projection and import a raster map, so you can run LSMetrics with your own data.
 
 Click on New Location wizard as follows:
 
@@ -69,7 +69,7 @@ Where is your raster data? Browse to import:
 
 [[/images/browse_to_import.png|browse_to_import]]
 
-And finally, click on "Import"
+And finally, click on "Import":
 
 [[/images/import.png|import]]
 
