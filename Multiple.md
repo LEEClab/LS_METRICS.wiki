@@ -1,4 +1,4 @@
-### Multiple maps
+### Single map or multiple maps?
 
 LSMetrics may calculate metrics for a single or multiple maps at once. If you select "single", choose the map name in the list of maps (only maps in you current [GRASS GIS mapset](https://grasswiki.osgeo.org/wiki/Location_and_Mapsets) will appear) and select the metrics you wish to calculate.
 
