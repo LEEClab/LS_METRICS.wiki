@@ -18,11 +18,11 @@ Query results are below:
 
 Summed area of one or more fragments connected by structural corridors (including the area of the corridors connecting them); if there are no fragments connected to the fragment in question, the value of this metric is equal to “fragment size”;
 
-[[/images/patch_size_v1.png]]
+[[/images/patch_size_v1.png|patch_size_v1]]
 
 See query results below:
 
-[[/images/patch_size_v1_q.png]]
+[[/images/patch_size_v1_q.png|patch_size_v1_q]]
 
 
 ### Fragment size map
@@ -31,11 +31,11 @@ See query results below:
 
 Area (given in ha) of any structurally isolated fragment, of any size, or the area of a fragment connected to another fragment by a structural corridor. Structural corridors are identified as parts of fragments with a width smaller than two times the specified edge depth;
 
-[[/images/fragment_size_60m_v1.png]]
+[[/images/fragment_size_60m_v1.png|fragment_size_60m_v1]]
 
 Query results are below:
 
-[[/images/fragment_size_60m_v1_q.png]]
+[[/images/fragment_size_60m_v1_q.png|fragment_size_60m_v1_q]]
 
 
 ### Structural connectivity
@@ -44,11 +44,11 @@ Query results are below:
 
 Difference (given in ha) between the Patch size and the Fragment size metrics; when a patch has only one fragment, its structural connectivity will be zero.
 
-[[/images/struct_connect_60m_v1.png]]
+[[/images/struct_connect_60m_v1.png|struct_connect_60m_v1]]
 
 Query results are below:
 
-[[/images/struct_connect_60m_v1_q.png]]
+[[/images/struct_connect_60m_v1_q.png|struct_connect_60m_v1_q]]
 
 
 ### Proportion of habitat
@@ -57,11 +57,11 @@ Query results are below:
 
 Proportion of the target landscape classes considering a selected window size.
 
-[[/images/prop_habitat_1000m_v3.png]]
+[[/images/prop_habitat_1000m_v3.png|prop_habitat_1000m_v3]]
 
 Query results are below:
 
-[[/images/prop_habitat_1000m_v3_q.png]]
+[[/images/prop_habitat_1000m_v3_q.png|prop_habitat_1000m_v3_q]]
 
 
 #### How to choose the window size?
