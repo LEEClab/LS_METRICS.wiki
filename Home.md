@@ -29,7 +29,7 @@ Contributors:
 
 + Juliana Silveira dos Santos <<juliana.silveiradossantos@gmail.com>>
 + Vinicius Rodrigues Tonetti <<vrtonetti@gmail.com>>
-+ Renata de Lara Muylaert <<renatamuy@gmail.com>>
++ Renata L. Muylaert <<renatamuy@gmail.com>>
 + Vanessa Ellen Weidt Campos <<vanessaellen@hotmail.com>>
 
 ## Citation
