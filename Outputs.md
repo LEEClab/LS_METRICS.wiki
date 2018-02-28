@@ -49,3 +49,4 @@ _HABMAT_diversity_1000m_simpson_size_33 | Landscape diversity using Simpson´s a
 _HABMAT_diversity_1000m_renyi_size_33_alpha_0.5 | Landscape diversity using Renyis´s algorithm and a 1000 m window size
 
 
+<!--\pagebreak-->
