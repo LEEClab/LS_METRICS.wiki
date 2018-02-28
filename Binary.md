@@ -1,4 +1,4 @@
-### Creating binary maps
+## Creating binary maps
 
 Most indices caluculated by LSMetrics are currently based on binary class (habitat/non-habitat) raster maps as input. If your map(s) are already classified this way (binary), you can use them straightforwardly as input to calculate metrics. If not, first you should select `Create binary map` and tell the app which pixel unique codes correspond to habitat. Then, you can use the resulting map as input to calculate landscape metrics by clicking in `Use binary maps to calculate other metrics`. 
 
