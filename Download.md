@@ -9,3 +9,4 @@ cd path/to/LSMetrics_dir
 # Clone it
 git clone "https://github.com/LEEClab/LS_METRICS.git"
 ```
+
