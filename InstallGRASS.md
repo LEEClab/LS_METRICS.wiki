@@ -35,3 +35,5 @@ For information on GRASS GIS installation on MacOS, take a look [here](https://g
 
 LSMetrics was not tested through the Graphical User Interface (GUI) in MacOS yet. If you want to do it, please tell us so that we can adapt the GUI slightly to it.
 However, LSMetrics package is expected to run in any MacOS platform through Python command line.
+
+<!--\pagebreak-->
