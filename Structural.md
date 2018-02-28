@@ -29,7 +29,7 @@ See query results below:
 
 Area (given in ha) of any structurally isolated fragment, of any size, or the area of a fragment connected to another fragment by a structural corridor. Structural corridors are identified as parts of fragments with a width smaller than two times the specified edge depth;
 
-[[/images/fraament_size_60m_v1.png]]
+[[/images/fragment_size_60m_v1.png]]
 
 Query results are below:
 
