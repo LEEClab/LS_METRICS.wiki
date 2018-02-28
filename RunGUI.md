@@ -8,6 +8,8 @@ Then, select the output directory where all the rasters with the chosen metrics 
 
 [[/images/7_output_directory_green.png|7_output_directory_green]]
 
+<!--\pagebreak-->
+
 
 
 
