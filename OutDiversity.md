@@ -39,4 +39,3 @@ The Rényi entropy is a generalization of the Shannon´s diversity index. Alpha 
 See query results below:
 
 [[/images/div_renyi_alpha05_1000m_v1_q.png]]
-
