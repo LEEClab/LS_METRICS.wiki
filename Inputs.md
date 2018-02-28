@@ -35,3 +35,5 @@ There are many alternatives of land use maps and binary maps for different geogr
 ## Reference system
 
 As LSMetrics uses meters and hectares the default units for calculating distances and areas, raster input maps must be exported in a metric coordinate reference system (CRS), such as [Albers](https://en.wikipedia.org/wiki/Albers_projection) or [UTM](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system) coordinate systems. Please, check the next sessions on creating a GRASS Location and be sure about your working [EPSG code](http://spatialreference.org/ref/epsg/).
+
+<!--\pagebreak-->
