@@ -22,11 +22,11 @@ Query results are below:
 
 Considering a specified Edge depth, this metric classifies the pixels as belonging to three categories: edge, core and matrix. How species really use habitat area would be represented by the core area, since many species have limitations on using edges or less quality areas than their preferred habitat.
 
-[[/images/meco_60m.png]]
+[[/images/meco_60m.png|meco_60m]]
 
 Query results are below:
 
-[[/images/meco_60m_q.png]]
+[[/images/meco_60m_q.png|meco_60m_q]]
 
 ### Binary maps for edge and core
 
@@ -34,21 +34,21 @@ Query results are below:
 
 In the core binary map, core are will be set as value "1".
 
-[[/images/core_bin_60m.png]]
+[[/images/core_bin_60m.png|core_bin_60m]]
 
 Query results are below:
 
-[[/images/core_bin_60m_q.png]]
+[[/images/core_bin_60m_q.png|core_bin_60m_q]]
 
 #### Edge binary maps
 
 In the edge binary maps, edge are will be set as value "1".
 
-[[/images/edge_bin_60m.png]]
+[[/images/edge_bin_60m.png|edge_bin_60m]]
 
 Query results are below:
 
-[[/images/edge_bin_60m_q.png]]
+[[/images/edge_bin_60m_q.png|edge_bin_60m_q]]
 
 ### Proportion of edge/core
 
@@ -56,19 +56,19 @@ Percentage of habitat and edge within a search radius (Window size parameter), g
 
 **_HABMAT_CORE_0060m_pct_1000m**
 
-[[/images/prop_core_60m_1000m.png]]
+[[/images/prop_core_60m_1000m.png|prop_core_60m_1000m]]
 
 Query results are below:
 
-[[/images/prop_core_60m_1000m_q.png]]
+[[/images/prop_core_60m_1000m_q.png|prop_core_60m_1000m_q]]
 
 **_HABMAT_EDGE_0060m_pct_1000m**
 
-[[/images/prop_edge_60m_1000m.png]]
+[[/images/prop_edge_60m_1000m.png|prop_edge_60m_1000m]]
 
 Query results are below:
 
-[[/images/prop_edge_60m_1000m_q.png]]
+[[/images/prop_edge_60m_1000m_q.png|prop_edge_60m_1000m_q]]
 
 
 ### Calculate area of edge/core clumps?
@@ -77,35 +77,35 @@ Given edge and core areas were identified, contiguous cells are clumped into edg
 
 **_HABMAT_CORE_0060m_AreaHA**
 
-[[/images/core_bin_60m.png]]
+[[/images/core_bin_60m.png|core_bin_60m]]
 
 Query results are below:
 
-[[/images/core_bin_60m_q.png]]
+[[/images/core_bin_60m_q.png|core_bin_60m_q]]
 
 **_HABMAT_CORE_0060m_pid**
 
-[[/images/core_pid_60m.png]]
+[[/images/core_pid_60m.png|core_pid_60m]]
 
 Query results are below:
 
-[[/images/core_pid_60m_q.png]]
+[[/images/core_pid_60m_q.png|core_pid_60m_q]]
 
 **_HABMAT_EDGE_0060m_AreaHA**
 
-[[/images/edge_clump_area_60m.png]]
+[[/images/edge_clump_area_60m.png|edge_clump_area_60m]]
 
 Query results are below:
 
-[[/images/edge_clump_area_60m_q.png]]
+[[/images/edge_clump_area_60m_q.png|edge_clump_area_60m_q]]
 
 **_HABMAT_EDGE_0060m_pid**
 
-[[/images/edge_pid_v2.png]]
+[[/images/edge_pid_v2.png|edge_pid_v2]]
 
 Query results are below:
 
-[[/images/edge_pid_v2_q.png]]
+[[/images/edge_pid_v2_q.png|edge_pid_v2_q]]
 
 
 
