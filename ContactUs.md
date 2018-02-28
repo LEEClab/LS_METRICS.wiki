@@ -9,3 +9,5 @@ LSMetrics was developed at the Spatial Ecology and Conservation Lab (LEEC), at U
 # Contribute
 
 You are also very welcome to contribute your own changes or new metrics to the LSMetrics tool. We are also open to dicuss the idea and how to implement other metrics needed for environmental research as well as for conservation and nature management purposes. Please submit a pull request or get in contact with us.
+
+<!--\pagebreak-->
