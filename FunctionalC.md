@@ -1,3 +1,5 @@
+## Functional connectivity metrics
+
 ### Functionally connected area
 
 Represents the total amount of habitat area (in hectares) functionally available for an organism located in a patch, given a gap crossing capability of the organism. This is calculated by generating a buffer of size equal to half of the gap crossing capacity of the organism, around all patches, grouping all habitat patches close enough in the same clusters of patches, and summing up the area of all the grouped patches.
