@@ -7,7 +7,8 @@ To work with your own GIS data, you must create a location with an **EPSG** (a c
 
 Click on New Location wizard as follows:
 
-[[/images/new.png]]
+[[/images/new.png|new location]]
+
 <!--
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/new.png)
 -->
@@ -16,18 +17,18 @@ Browse the file containing the rasters of interest:
 
 <!--
 ![](https://github.com/LEEClab/LS_METRICS/blob/master/images/where_is_your_gis_data.png) -->
-[[/images/where_is_your_gis_data.png]] 
+[[/images/where_is_your_gis_data.png|where is your data]] 
 
 Choose a simple name for your Location (Here we keep as the default **newLocation**):    
 **(Please avoid using spaces and special characters on the name of the location!!!)**
 
-[[/images/name_location.png]]
+[[/images/name_location.png|name location]]
 
 Now it is time to select your working EPSG, which is basically the [spatial reference system](https://en.wikipedia.org/wiki/Spatial_reference_system) of your data. If you don't know which one is it, figure it out [here](http://spatialreference.org/ref/epsg/).
 
-[[/images/select_EPSG.png]]
+[[/images/select_EPSG.png|select epdg]]
 
-[[/images/define_EPSG.png]] 
+[[/images/define_EPSG.png|define epsg]] 
 
 You also can easily read the right spatial references system from a georeferenced file.
 
