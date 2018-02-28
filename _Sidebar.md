@@ -1,6 +1,6 @@
 ## [Home](Home)
 ## [Brief description](LSMetricsDescription)
-## Using LSMetrics
+## Using LSMetrics(Use)
 1. [Downloading LSMetrics](Download)
 2. [Installing GRASS GIS](InstallGRASS)
 3. [Preparation of inputs](Inputs)
