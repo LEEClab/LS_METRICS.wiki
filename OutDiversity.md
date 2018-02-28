@@ -1,3 +1,5 @@
+## Metrics of landscape diversity
+
 LSMetrics calculates four metrics of Landscape Diversity. See the example outputs below:
 
 ### Shannon
