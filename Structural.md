@@ -1,3 +1,5 @@
+## Metrics of structural connectivity
+
 Here we will show the outputs of each metric and a print of their Query results in GRASS GIS display.
 
 ### Create Binary map
