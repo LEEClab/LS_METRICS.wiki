@@ -5,7 +5,7 @@
 2. [Installing GRASS GIS](InstallGRASS)
 3. [Preparation of inputs](Inputs)
 4. [Starting](Starting)
-    1. [Open a GRASS project](GRASSLocation)
+    1. [Open a GRASS GIS project](GRASSLocation)
     2. [Run LSMetrics](LSMetricsRun)
 5. [Running LSMetrics through GUI](RunGUI)
     1. [Single or Multiple maps?](Multiple)
