@@ -8,7 +8,7 @@ See this binary map of Rio Claro based on forest classes (not necessarily native
 
 Query results are below:
 
-[[/images/binary_map.png|binary_map_q]]
+[[/images/binary_map_q.png|binary_map_q]]
 
 ### Patch size map
 
