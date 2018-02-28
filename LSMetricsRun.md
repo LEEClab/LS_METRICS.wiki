@@ -1,4 +1,3 @@
-
 ## Run LSMetrics
 
 Now it is finally time to use the package itself. Use the GRASS terminal (the black screen) to start LSMetrics. First change to LSMetrics directory and run it using python:
