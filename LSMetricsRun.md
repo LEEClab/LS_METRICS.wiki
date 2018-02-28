@@ -28,3 +28,4 @@ Now take a look at the Windows GUI (the GUI may be slightly different on differe
 
 If the GUI does not appear completely in your screen, check your screen resolution (at least 900 pixels in the vertical direction) and your percent of text display (up to **125%**) so that the program window entirely appears.
 (we'll solve that soon!).
+
