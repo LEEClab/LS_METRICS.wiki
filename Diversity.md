@@ -2,5 +2,3 @@ Diversity indexes require multi-class raster maps. In order to calculate landsca
 The user must choose the window size that will be used to calculate the diversity in landscape. In the example, we set as 1000 m and click to calculate all diversity measures. This means that the search radius will be 1000 meters.
 
 [[/images/4_diversity.png|4_diversity]]
-
-
