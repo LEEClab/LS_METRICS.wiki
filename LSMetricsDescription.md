@@ -63,3 +63,5 @@ Niebuhr, B. B. S.; Martello, F.; Ribeiro, J. W.; Vancine, M. H.; Muylaert, R. L.
    1. `APA_Sao_Joao_RJ_cut_SIRGAS_UTM23S.tif`: A land use map in Rio de Janeiro state, Brazil, inside the [Golden Lion Tamarin](http://www.iucnredlist.org/details/11506/0) occurrence region. The map was classified based on [LANDSAT 7](http://landsat.usgs.gov/) satellite images.
    2. `SP_RioClaro_use_raster.tif`: A land use raster of the municipality of Rio Claro, State of São Paulo, Brazil.
 
+
+<!--\pagebreak-->
