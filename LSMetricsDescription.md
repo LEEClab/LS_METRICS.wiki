@@ -10,7 +10,7 @@ Once a GRASS project is created and raster maps are imported into it, using r.im
 
 The output maps consist in raster maps for each chosen landscape metric, as well as text files with statistics of some of the metrics at the patch or class level, to be analyzed with any statistical software.
 
-![](../images/fig_1_flowchart_lsmetrics.png "LSMetrics Flowchart")
+[[/images/fig_1_flowchart_lsmetrics.png|LSMetrics Flowchart]]
 
 ## Metrics
 
