@@ -15,7 +15,3 @@ This is an example of land use map that was transformed in a binary habitat map 
 Below you may find another classic representation of binary maps. In the first, "1" (yellow) values represent the matrix, on the second the "1" (yellow) values represent the habitat areas.
 
 [[/images/binary_maps.png|binary_maps]]
-
-
-
-
