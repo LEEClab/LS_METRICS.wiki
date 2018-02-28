@@ -109,8 +109,3 @@ Query results are below:
 
 
 
-
-
-
-
-
