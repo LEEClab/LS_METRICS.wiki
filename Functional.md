@@ -58,8 +58,3 @@ Query results are below:
 Query results are below:
 
 [[/images/funct_con_area_complete_pid_60m_v1_q.png]]
-
-
-
-
-
