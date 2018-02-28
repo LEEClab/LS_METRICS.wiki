@@ -1,3 +1,5 @@
+# 6. LSMetrics outputs
+
 After LSMetrics runs, you will see in your screen the following message, with a sound:
 
 [[/images/5_calculations_finished.png|5_calculations_finished]]
