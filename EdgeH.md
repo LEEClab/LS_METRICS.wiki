@@ -24,10 +24,10 @@ Considering a specified Edge depth, this metric classifies the pixels as belongi
 
 Percentage of habitat and edge within a search radius (Window size parameter), given a specified edge depth (Edge depths parameter).
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/core_perc.png)
+<!--![](https://github.com/LEEClab/LS_METRICS/blob/master/images/core_perc.png)-->
 [[/images/core_perc.png|core_perc]]
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/edge_perc.png)
+<!--![](https://github.com/LEEClab/LS_METRICS/blob/master/images/edge_perc.png)-->
 [[/images/edge_perc.png|edge_perc]]
 
 #### Edge depths
