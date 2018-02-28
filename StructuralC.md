@@ -1,4 +1,4 @@
-
+## Structural connectivity metrics
 
 ### Patch size
 
