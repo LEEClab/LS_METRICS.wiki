@@ -20,7 +20,7 @@
     1. [Outputs of Structural connectivity](Structural)
     2. [Outputs of Functional connectivity](Functional)
     3. [Outputs of Edge, Habitat, and Core area](Amount)
-    4. [Outputs of Diversity](Diversity)
+    4. [Outputs of Diversity](OutDiversity)
     5. [Outputs of pids and fids](pids)
 
 6. [PDF manual](https://github.com/LEEClab/LS_CORRIDORS/blob/master/Tutorial_LSCorridors_v1_0_0_2016_06_d01.pdf)
