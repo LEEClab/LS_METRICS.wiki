@@ -1,4 +1,4 @@
-# Running LSMetrics through GUI
+# 5. Running LSMetrics through GUI
 
 Here we briefly explain how to set some important parameters used in LSmetrics. Again, make sure your input raster is using a metric coordinate reference system (CRS) by selecting the right EPSG. If your raster maps are not in a metric system EPSG, you will need to reproject them. For the reprojection, you need to know which is the SRC of your maps with projection different from your location. To do this, take a look at [v.import](https://grass.osgeo.org/grass72/manuals/v.import.html).
 
