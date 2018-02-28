@@ -2,7 +2,7 @@
 
 LSMetrics may calculate metrics for a single or multiple maps at once. If you select "single", choose the map name in the list of maps (only maps in you current [GRASS GIS mapset](https://grasswiki.osgeo.org/wiki/Location_and_Mapsets) will appear) and select the metrics you wish to calculate.
 
-Alternatively, you can run the selected metrics for multiple input maps in a single run, if they share some part of their names. For instance, **let's say** you have the following three maps within your current [mapset](https://grasswiki.osgeo.org/wiki/Location_and_Mapsets):
+Alternatively, you can run the selected metrics for multiple input maps in a single run, if they share some part of their names, using [regular expressions](http://www.grymoire.com/Unix/Regular.html). For instance, **let's say** you have the following three maps within your current [mapset](https://grasswiki.osgeo.org/wiki/Location_and_Mapsets):
 - APA_Rio_Sao_Joao_tif
 - SP_RioClaro_North_tif
 - SP_RioClaro_South
