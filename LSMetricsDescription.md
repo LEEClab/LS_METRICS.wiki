@@ -16,34 +16,34 @@ The output maps consist in raster maps for each chosen landscape metric, as well
 
 LSMetrics currently perform the following calculations:
 
-Preparation of inputs:
+Preparation of inputs:  
 * Transformation of land use maps in binary class maps
 
-Metrics of _structural connectivity_:
-* Patch size
-* Fragment size
-* Structural connectivity
-* Proportion of habitat
+Metrics of _structural connectivity_:  
+* Patch size  
+* Fragment size  
+* Structural connectivity  
+* Proportion of habitat  
 
-Metrics of _functional connectivity_:
-* Functionally connected area
-* Functional connectivity
-* Complete functionally connected area
+Metrics of _functional connectivity_:  
+* Functionally connected area  
+* Functional connectivity  
+* Complete functionally connected area  
 
-Edge-based metrics:
-* Classification in core/edge/matrix
-* Classification in landscape elements: edge/core/stepping stones/corridors/branches/matrix
-* Binary maps: edge/non-edge
-* Binary maps: core/non-core
-* Propotion of edge area
-* Proportion of core area
-* Area of clumps of edge and core areas
+Edge-based metrics:  
+* Classification in core/edge/matrix  
+* Classification in landscape elements: edge/core/stepping stones/corridors/branches/matrix  
+* Binary maps: edge/non-edge  
+* Binary maps: core/non-core  
+* Proportion of edge area  
+* Proportion of core area  
+* Area of clumps of edge and core areas  
 
-Landscape diversity (through the [r.diversity GRASS addon](https://grass.osgeo.org/grass74/manuals/addons/r.diversity.html)):
-* Shannon
-* Simpson
-* Pielou
-* Rényi
+Landscape diversity (through the [r.diversity GRASS addon](https://grass.osgeo.org/grass74/manuals/addons/r.diversity.html)):  
+* Shannon  
+* Simpson  
+* Pielou  
+* Rényi  
 
 For more information on the metrics calculated and details on implementation, look at the publication:
 
