@@ -1,4 +1,4 @@
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/LSapps_bg.png)
+[[/images/LSapps_bg.png|LSApps]]
 
 The LEEC lab team has developed several tools for spatial and landscape analysis:
 #### [LSMetrics](https://github.com/LEEClab/LS_METRICS)
@@ -8,4 +8,4 @@ The LEEC lab team has developed several tools for spatial and landscape analysis
 
 # [Take a look in our website!](http://leec.eco.br)
 
-![](https://github.com/LEEClab/LS_METRICS/blob/master/images/logo-leec.jpg)
+[[/images/logo-leec.jpg|Logo LEEC]]
