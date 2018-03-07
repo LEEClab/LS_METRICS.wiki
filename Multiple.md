@@ -14,6 +14,6 @@ For running the calculations for a sequence of rasters with a string common patt
 - if the file names' common pattern is all that starts with "SP", put: `SP*` (see the image below);  
 - if you want to select all maps that contain "forest" in any part of the file name, put: `*forest*`;  
 - if you want all maps that end with "SP", type: `*SP` ;  
-- if you want to use all maps loaded in you current mapset as input, type: "*".  
+- if you want to use all maps loaded in you current mapset as input, type: `*`.  
 
 [[/images/2_multiple_and_pattern.png|2_multiple_and_pattern]]
