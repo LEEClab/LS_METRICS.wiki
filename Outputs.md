@@ -27,11 +27,11 @@ Take a look on the 27 output suffixes of file names for our example data:
 |_HABMAT_0060m_fragment_AreaHA | Fragment area in hectars |
 |_HABMAT_0100m_func_connect_AreaHA | Functional connected area in hectars using a 100 crossing distance |
 |_HABMAT_0060m_structural_connectivity | Classification of structural elements with a 60 m edge depth |
-|_0100m_func_connect_AreaHA | Functional connected area in hectars using a 100 crossing distance |
-|_0100m_func_connect_complete_AreaHA | Complete functionally connected area in hectars using a 100 window |
-|_0100m_func_connect_complete_pid | PIDs of Complete functionally connected area in hectars using a 100 window|
-|_0100m_func_connect_pid | PIDs of clumps for functional connectivity using a 100 m crossing distance|
-|_0100m_functional_connectivity | Functional connectivity using a 100 m crossing distance|
+|_HABMAT_0100m_func_connect_AreaHA | Functional connected area in hectars using a 100 crossing distance |
+|_HABMAT_0100m_func_connect_complete_AreaHA | Complete functionally connected area in hectars using a 100 window |
+|_HABMAT_0100m_func_connect_complete_pid | PIDs of Complete functionally connected area in hectars using a 100 window|
+|_HABMAT_0100m_func_connect_pid | PIDs of clumps for functional connectivity using a 100 m crossing distance|
+|_HABMAT_0100m_functional_connectivity | Functional connectivity using a 100 m crossing distance|
 |_HABMAT_EDGE_0060m  | Edge area binary map using a 60 m edge depth|
 |_HABMAT_EDGE_0060m_AreaHA | Edge area map using a 60 m edge depth|
 |_HABMAT_EDGE_0060m_pct_1000m| Proportion of edge using a 60 m edge depth|
