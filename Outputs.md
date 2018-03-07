@@ -18,7 +18,7 @@ If you choose all metrics, you will see them in the output file you´ve chosen b
 
 Next, we are going to briefly present a layout of each landscape metrics outputs, together with their sufix file names and query results in printscreens of GRASS GIS displays.
 
-Take a look on the 27 output sufixes of file names for our example data:
+Take a look on the 27 output suffixes of file names for our example data:
 
 |Metric | Sufix of file name|
 |--- | ---|
