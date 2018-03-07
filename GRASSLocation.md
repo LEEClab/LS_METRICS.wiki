@@ -117,4 +117,5 @@ Now see the code for showing the already existent example data:
 
 `d.rast map=APA_Sao_Joao_RJ_cut_SIRGAS_UTM23S@PERMANENT`
 
-`d.rast map=SP_RioClaro_use_raster@PERMANENT`
+`d.rast map=SP_RioClaro_use_raster@PERMANENT`  
+
