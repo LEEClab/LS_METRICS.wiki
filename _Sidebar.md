@@ -23,7 +23,7 @@
     4. [Outputs of Diversity](OutDiversity)
     5. [Outputs of pids and fids](pids)
 
-6. [PDF manual](/LSMetrics_v1_0_0_manual.pdf)
+6. [PDF manual](LSMetrics_v1_0_0_manual.pdf)
 
 ## [Contact us](ContactUs)
 ## [About LEEC lab and LS apps](LEEC)
