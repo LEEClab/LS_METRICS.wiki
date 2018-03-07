@@ -1,8 +1,5 @@
-<!--
-<p align="center"> 
-  <img src="https://github.com/LEEClab/LS_METRICS/blob/master/images/LSMetrics_logo_low_res.png">
-</p>
--->
+
+<!--\pagebreak-->
 
 # Welcome to the LSMetrics wiki manual! 
 
