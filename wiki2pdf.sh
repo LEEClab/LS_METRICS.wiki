@@ -11,7 +11,8 @@ sed -i 's/\]\]/"\)/g' *.md
 sed -i 's/<!--\\pagebreak-->/\\pagebreak/g' *.md
 
 # For one single pdf
-pandoc -s FrontPage.md Home.md LSMetricsDescription.md Use.md Download.md InstallGRASS.md Inputs.md Starting.md GRASSLocation.md LSMetricsRun.md RunGUI.md Multiple.md Binary.md StructuralC.md FunctionalC.md EdgeH.md Diversity.md pidsf.md Outputs.md Structural.md Functional.md Amount.md OutDiversity.md pids.md ContactUs.md LEEC.md -o LSMetrics_v1_0_0_manual.pdf
+pandoc input.md  -o output.pdf
+pandoc -s FrontPage.md Home.md LSMetricsDescription.md Use.md Download.md InstallGRASS.md Inputs.md Starting.md GRASSLocation.md LSMetricsRun.md RunGUI.md Multiple.md Binary.md StructuralC.md FunctionalC.md EdgeH.md Diversity.md pidsf.md Outputs.md Structural.md Functional.md Amount.md OutDiversity.md pids.md ContactUs.md LEEC.md --include-in-header header.tex -o ../LSMetrics_v1_0_0_manual.pdf
 
 pandoc -s FrontPage.md Home.md LSMetricsDescription.md Use.md Download.md InstallGRASS.md Inputs.md Starting.md GRASSLocation.md LSMetricsRun.md RunGUI.md Multiple.md Binary.md StructuralC.md FunctionalC.md EdgeH.md Diversity.md pidsf.md Outputs.md Structural.md Functional.md Amount.md OutDiversity.md pids.md ContactUs.md LEEC.md -o LSMetrics_v1_0_0_manual.html
 
